@@ -1,0 +1,65 @@
+pulau,provinsi,kota,tahun,jumlah_hari,rata2_ispu,median_ispu,maks_ispu,hari_tidak_sehat,pct_hari_tidak_sehat,hari_berbahaya,rata2_pm25_ugm3,jumlah_bulan,tahun_lengkap
+Sumatera,Jambi,Jambi,2023,365,47.59,50.0,80.0,0,0.0,0,16.09,12,True
+Sumatera,Jambi,Jambi,2024,366,44.43,42.0,234.0,2,0.55,0,14.67,12,True
+Sumatera,Jambi,Jambi,2025,365,43.9,42.0,113.0,1,0.27,0,14.08,12,True
+Sumatera,Jambi,Jambi,2026,304,71.9,50.0,289.0,55,18.09,0,33.01,10,False
+Sumatera,Sumatera Selatan,Palembang,2023,365,55.82,54.0,153.0,12,3.29,0,21.4,12,True
+Sumatera,Sumatera Selatan,Palembang,2024,366,44.23,45.0,92.0,0,0.0,0,14.38,12,True
+Sumatera,Sumatera Selatan,Palembang,2025,365,44.91,46.0,67.0,0,0.0,0,13.77,12,True
+Sumatera,Sumatera Selatan,Palembang,2026,304,66.29,50.0,282.0,49,16.12,0,28.03,10,False
+Sumatera,Riau,Pekanbaru,2023,365,54.83,54.0,108.0,1,0.27,0,20.36,12,True
+Sumatera,Riau,Pekanbaru,2024,366,50.73,51.0,91.0,0,0.0,0,17.86,12,True
+Sumatera,Riau,Pekanbaru,2025,365,49.36,51.0,82.0,0,0.0,0,16.36,12,True
+Sumatera,Riau,Pekanbaru,2026,304,67.27,55.0,253.0,46,15.13,0,30.08,10,False
+Jawa,Jawa Barat,Bandung,2023,365,87.77,88.0,127.0,74,20.27,0,45.3,12,True
+Jawa,Jawa Barat,Bandung,2024,366,91.17,91.5,176.0,91,24.86,0,47.86,12,True
+Jawa,Jawa Barat,Bandung,2025,365,112.61,113.0,163.0,265,72.6,0,67.79,12,True
+Jawa,Jawa Barat,Bandung,2026,304,117.23,119.0,169.0,227,74.67,0,72.26,10,False
+Jawa,DKI Jakarta,Jakarta,2023,365,107.22,102.0,232.0,193,52.88,0,51.01,12,True
+Jawa,DKI Jakarta,Jakarta,2024,366,102.64,101.0,211.0,185,50.55,0,50.77,12,True
+Jawa,DKI Jakarta,Jakarta,2025,365,97.8,99.0,182.0,170,46.58,0,52.62,12,True
+Jawa,DKI Jakarta,Jakarta,2026,304,90.55,90.5,163.0,79,25.99,0,45.83,10,False
+Jawa,Jawa Timur,Surabaya,2023,365,77.74,72.0,140.0,63,17.26,0,35.59,12,True
+Jawa,Jawa Timur,Surabaya,2024,366,75.22,69.0,155.0,52,14.21,0,32.48,12,True
+Jawa,Jawa Timur,Surabaya,2025,365,90.32,86.0,168.0,112,30.68,0,47.42,12,True
+Jawa,Jawa Timur,Surabaya,2026,304,76.1,73.0,139.0,31,10.2,0,35.46,10,False
+Kalimantan,Kalimantan Selatan,Banjarmasin,2023,365,41.49,39.0,148.0,2,0.55,0,13.5,12,True
+Kalimantan,Kalimantan Selatan,Banjarmasin,2024,366,37.5,35.5,82.0,0,0.0,0,11.71,12,True
+Kalimantan,Kalimantan Selatan,Banjarmasin,2025,365,43.7,44.0,65.0,0,0.0,0,14.07,12,True
+Kalimantan,Kalimantan Selatan,Banjarmasin,2026,304,56.13,43.0,398.0,27,8.88,1,24.68,10,False
+Kalimantan,Kalimantan Tengah,Palangka Raya,2023,365,49.29,33.0,322.0,37,10.14,1,23.55,12,True
+Kalimantan,Kalimantan Tengah,Palangka Raya,2024,366,31.53,29.0,83.0,0,0.0,0,9.93,12,True
+Kalimantan,Kalimantan Tengah,Palangka Raya,2025,365,32.3,31.0,58.0,0,0.0,0,9.85,12,True
+Kalimantan,Kalimantan Tengah,Palangka Raya,2026,304,163.81,36.0,1244.0,90,29.61,59,139.57,10,False
+Kalimantan,Kalimantan Barat,Pontianak,2023,365,50.01,47.0,185.0,19,5.21,0,19.14,12,True
+Kalimantan,Kalimantan Barat,Pontianak,2024,366,36.78,34.0,80.0,0,0.0,0,11.48,12,True
+Kalimantan,Kalimantan Barat,Pontianak,2025,365,44.86,44.0,99.0,0,0.0,0,14.76,12,True
+Kalimantan,Kalimantan Barat,Pontianak,2026,304,72.81,53.0,248.0,70,23.03,0,35.97,10,False
+Sulawesi,Sulawesi Selatan,Makassar,2023,365,45.17,45.0,67.0,0,0.0,0,14.44,12,True
+Sulawesi,Sulawesi Selatan,Makassar,2024,366,47.73,49.5,90.0,0,0.0,0,16.05,12,True
+Sulawesi,Sulawesi Selatan,Makassar,2025,365,58.27,58.0,93.0,0,0.0,0,22.57,12,True
+Sulawesi,Sulawesi Selatan,Makassar,2026,304,56.91,54.0,138.0,11,3.62,0,21.83,10,False
+Sulawesi,Sulawesi Utara,Manado,2023,365,34.14,33.0,135.0,3,0.82,0,9.23,12,True
+Sulawesi,Sulawesi Utara,Manado,2024,366,31.46,30.0,80.0,0,0.0,0,7.32,12,True
+Sulawesi,Sulawesi Utara,Manado,2025,365,33.38,32.0,57.0,0,0.0,0,7.21,12,True
+Sulawesi,Sulawesi Utara,Manado,2026,304,41.66,38.0,111.0,2,0.66,0,11.96,10,False
+Sulawesi,Sulawesi Tengah,Palu,2023,365,34.85,33.0,55.0,0,0.0,0,10.61,12,True
+Sulawesi,Sulawesi Tengah,Palu,2024,366,34.15,33.0,56.0,0,0.0,0,10.46,12,True
+Sulawesi,Sulawesi Tengah,Palu,2025,365,42.92,43.0,62.0,0,0.0,0,13.63,12,True
+Sulawesi,Sulawesi Tengah,Palu,2026,304,46.77,45.0,105.0,1,0.33,0,16.38,10,False
+Bali & Nusa Tenggara,Bali,Denpasar,2023,365,36.14,36.0,81.0,0,0.0,0,11.16,12,True
+Bali & Nusa Tenggara,Bali,Denpasar,2024,366,35.35,34.0,100.0,0,0.0,0,10.76,12,True
+Bali & Nusa Tenggara,Bali,Denpasar,2025,365,37.27,35.0,74.0,0,0.0,0,11.11,12,True
+Bali & Nusa Tenggara,Bali,Denpasar,2026,304,38.14,36.0,75.0,0,0.0,0,11.42,10,False
+Papua,Papua,Jayapura,2023,365,23.48,22.0,44.0,0,0.0,0,7.23,12,True
+Papua,Papua,Jayapura,2024,366,24.83,24.0,57.0,0,0.0,0,7.68,12,True
+Papua,Papua,Jayapura,2025,365,23.41,22.0,41.0,0,0.0,0,7.03,12,True
+Papua,Papua,Jayapura,2026,304,28.7,25.0,71.0,0,0.0,0,8.86,10,False
+Papua,Papua Barat Daya,Sorong,2023,365,21.55,20.0,52.0,0,0.0,0,6.37,12,True
+Papua,Papua Barat Daya,Sorong,2024,366,18.66,18.0,41.0,0,0.0,0,5.15,12,True
+Papua,Papua Barat Daya,Sorong,2025,365,20.35,20.0,43.0,0,0.0,0,4.67,12,True
+Papua,Papua Barat Daya,Sorong,2026,304,32.7,24.0,119.0,6,1.97,0,11.15,10,False
+Papua,Papua Tengah,Timika,2023,365,29.88,28.0,84.0,0,0.0,0,9.5,12,True
+Papua,Papua Tengah,Timika,2024,366,28.0,25.0,62.0,0,0.0,0,8.67,12,True
+Papua,Papua Tengah,Timika,2025,365,34.69,34.0,64.0,0,0.0,0,10.89,12,True
+Papua,Papua Tengah,Timika,2026,304,44.76,40.0,208.0,17,5.59,0,17.76,10,False

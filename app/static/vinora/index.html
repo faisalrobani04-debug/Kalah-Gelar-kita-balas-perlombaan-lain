@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- ISPU Nusantara — tampilan konsep "Vinora": peta satelit memenuhi bingkai, semua panel kaca gelap mengambang.
+     Dirender oleh app/app.py (style.css & app.js disisipkan ke berkas ini, data JSON menggantikan penanda DATA).
+     Semua angka dihitung dari data/processed/ & insights.json (app/vinora_data.py) lalu diagregasi di app.js sesuai
+     filter; tidak ada angka yang diketik di berkas ini. -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISPU Nusantara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<!-- Peta 3D (geo3D, lines3D, bar3D). Bila gagal dimuat / WebGL tidak ada, app.js memakai peta 2D Leaflet di atas. -->
+<script src="https://cdn.jsdelivr.net/npm/echarts-gl@2.0.9/dist/echarts-gl.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layar" id="layar">
+  <div id="peta" role="region" aria-label="Peta satelit 16 kota"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Bar atas -->
+  <div class="kaca logo" aria-label="ISPU Nusantara"><span class="logo-ikon"><i class="ti ti-wind"></i></span><b>ISPU Nusantara.</b></div>
+  <div class="kaca cari" role="search">
+    <i class="ti ti-search"></i>
+    <input id="cari" type="text" autocomplete="off" placeholder="Cari kota, provinsi, atau pulau…" aria-label="Cari kota, provinsi, atau pulau">
+    <div class="kaca saran" id="saran" role="listbox" hidden></div>
+  </div>
+  <div class="fokus-chip" id="fokus-chip" hidden></div>
+  <div class="kanan-atas">
+    <button type="button" class="kaca tombol-ikon" id="btn-reset" title="Reset filter & fokus" aria-label="Reset filter dan fokus"><i class="ti ti-rotate-clockwise-2"></i><span class="t-lbl" aria-hidden="true">Reset filter</span></button>
+    <button type="button" class="kaca tombol-ikon" id="btn-filter" title="Filter data" aria-label="Filter data" aria-expanded="false"><i class="ti ti-adjustments-horizontal"></i><span class="t-lbl" aria-hidden="true">Filter</span><span class="titik-filter" id="titik-filter" hidden></span></button>
+    <div class="kaca tim"><span class="avatar">NT</span><span class="tim-teks"><b>[NAMA TIM]</b><small>Tim analisis ISPU</small></span></div>
+  </div>
+
+  <!-- Rail tampilan -->
+  <nav class="kaca rail" id="rail" aria-label="Tampilan dashboard"></nav>
+
+  <!-- Pil layer peta & legenda -->
+  <div class="kaca lapis" id="lapis" role="group" aria-label="Lapisan peta"></div>
+  <div class="kaca legenda" id="legenda"></div>
+
+  <!-- Panel kanan & dua panel bawah (isinya berganti menurut tampilan) -->
+  <aside class="kaca panel-kanan" id="kanan" aria-live="polite"></aside>
+  <section class="bawah" id="bawah">
+    <div class="kaca panel" id="bawah1"></div>
+    <div class="kaca panel" id="bawah2"></div>
+  </section>
+
+  <!-- Kartu rincian kota yang terjabarkan saat kursor mendekat (diisi & diposisikan oleh app.js) -->
+  <div class="sk-kartu" id="sk-kartu" aria-hidden="true"></div>
+
+  <!-- Popover filter, popup kota, modal daftar, toast -->
+  <div class="kaca popover" id="filter" role="dialog" aria-label="Filter data" hidden></div>
+  <div class="kaca popup" id="popup" role="dialog" aria-label="Detail kota" hidden></div>
+  <div class="kaca modal" id="modal" role="dialog" hidden></div>
+  <div class="kaca toast" id="toast" role="status" hidden></div>
+</div>
+<script id="data" type="application/json">__DATA__</script>
+<!-- Geometri 38 provinsi untuk peta 3D (app/static/vinora/data/peta3d.json; sumber & lisensi di dalamnya) -->
+<script id="geo3d" type="application/json">__GEO3D__</script>
+<script src="app.js"></script>
+</body>
+</html>

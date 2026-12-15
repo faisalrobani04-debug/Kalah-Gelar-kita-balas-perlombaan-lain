@@ -1,0 +1,34 @@
+﻿dataset,kolom,tipe_data,satuan,deskripsi,jumlah_unik,jumlah_kosong
+utama_cams,tanggal,datetime64[ns],-,Tanggal pengamatan (harian),1400,0
+utama_cams,pulau,object,-,"Wilayah pulau: Sumatera, Jawa, Kalimantan, Sulawesi, Bali & Nusa Tenggara, Papua",6,0
+utama_cams,provinsi,object,-,Nama provinsi,16,0
+utama_cams,kota,object,-,Nama kota (diwakili satu titik grid CAMS di pusat kota),16,0
+utama_cams,lat,float64,derajat,Lintang titik pusat kota,16,0
+utama_cams,lon,float64,derajat,Bujur titik pusat kota,16,0
+utama_cams,pm10_ugm3,float64,µg/m³,"Konsentrasi PM10, rata-rata 24 jam",1303,0
+utama_cams,pm25_ugm3,float64,µg/m³,"Konsentrasi PM2.5, rata-rata 24 jam",1177,0
+utama_cams,so2_ugm3,float64,µg/m³,"Konsentrasi SO2, rata-rata 24 jam",751,0
+utama_cams,co_ugm3,float64,µg/m³,"Konsentrasi CO, maksimum rata-rata 8 jam bergulir",11290,0
+utama_cams,o3_ugm3,float64,µg/m³,"Konsentrasi O3, maksimum 1 jam",438,0
+utama_cams,no2_ugm3,float64,µg/m³,"Konsentrasi NO2, maksimum 1 jam",1592,0
+utama_cams,ispu_pm10,float64,indeks,Sub-indeks ISPU PM10,197,0
+utama_cams,ispu_pm25,float64,indeks,Sub-indeks ISPU PM2.5,278,0
+utama_cams,ispu_so2,float64,indeks,Sub-indeks ISPU SO2,79,0
+utama_cams,ispu_co,float64,indeks,Sub-indeks ISPU CO,191,0
+utama_cams,ispu_o3,float64,indeks,Sub-indeks ISPU O3,241,0
+utama_cams,ispu_no2,float64,indeks,Sub-indeks ISPU NO2,124,0
+utama_cams,ispu_max,float64,indeks,ISPU harian = sub-indeks tertinggi dari 6 parameter (tanpa HC),295,0
+utama_cams,parameter_kritis,object,-,"Polutan penyumbang sub-indeks tertinggi (PM10, PM2.5, SO2, CO, O3, NO2)",6,0
+utama_cams,kategori,object,-,Kategori ISPU: BAIK / SEDANG / TIDAK SEHAT / SANGAT TIDAK SEHAT / BERBAHAYA,5,0
+jakarta_dlh,tanggal,datetime64[ns],-,Tanggal pengamatan (harian),1065,0
+jakarta_dlh,provinsi,object,-,Nama provinsi (DKI Jakarta),1,0
+jakarta_dlh,stasiun,object,-,Nama SPKU DLH DKI Jakarta (DKI1–DKI5),5,0
+jakarta_dlh,ispu_pm10,float64,indeks,Sub-indeks ISPU PM10 dari DLH,100,445
+jakarta_dlh,ispu_pm25,float64,indeks,Sub-indeks ISPU PM2.5 dari DLH,145,343
+jakarta_dlh,ispu_so2,float64,indeks,Sub-indeks ISPU SO2 dari DLH,70,84
+jakarta_dlh,ispu_co,float64,indeks,Sub-indeks ISPU CO dari DLH,51,81
+jakarta_dlh,ispu_o3,float64,indeks,Sub-indeks ISPU O3 dari DLH,82,64
+jakarta_dlh,ispu_no2,float64,indeks,Sub-indeks ISPU NO2 dari DLH,96,124
+jakarta_dlh,ispu_max,float64,indeks,ISPU harian (nilai sub-indeks tertinggi) dari DLH,141,0
+jakarta_dlh,parameter_pencemar_kritis,object,-,"Polutan kritis menurut DLH (ditulis PM25, bukan PM2.5)",11,70
+jakarta_dlh,kategori,object,-,Kategori ISPU dari DLH,4,31

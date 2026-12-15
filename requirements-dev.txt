@@ -1,0 +1,6 @@
+# Paket tambahan untuk menjalankan notebook, mengekspor PNG grafik, dan membuat dokumen.
+# Dashboard (Streamlit Community Cloud) cukup memakai requirements.txt.
+-r requirements.txt
+jupyter==1.1.1
+kaleido==1.5.2
+python-docx==1.2.0

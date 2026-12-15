@@ -1,0 +1,1122 @@
+{
+  "meta": {
+    "judul": "Insight ISPU Antarpulau Indonesia",
+    "dibuat": "2026-11-29",
+    "periode_data": "2023-01-01 s.d. 2026-10-31",
+    "periode_stabil": "2023–2025",
+    "sumber": "CAMS via Open-Meteo (estimasi model, diolah menjadi ISPU Permen LHK P.14/2020); SPKU DLH DKI Jakarta (Satu Data Jakarta)",
+    "catatan": "Semua angka dihitung otomatis oleh notebooks/05_insights.ipynb. Insight disajikan sebagai perbandingan relatif.",
+    "status_keyakinan": {
+      "Kuat": "Konsisten dengan/tanpa 2026 dan didukung validasi atau uji statistik",
+      "Sedang": "Pola relatif jelas, tetapi bergantung pada ambang absolut atau belum tervalidasi",
+      "Indikatif": "Bergantung pada data 2026 atau perlu konfirmasi sumber eksternal"
+    }
+  },
+  "kpi": [
+    {
+      "id": "rata2_nasional",
+      "label": "Rata-rata ISPU 16 kota",
+      "nilai": 52.7306,
+      "satuan": "ISPU",
+      "catatan": "Seluruh periode; estimasi CAMS (cenderung lebih tinggi)"
+    },
+    {
+      "id": "median_kota",
+      "label": "Median rata-rata kota (acuan relatif)",
+      "nilai": 50.6207,
+      "satuan": "ISPU",
+      "catatan": "Dipakai sebagai acuan rasio antarwilayah"
+    },
+    {
+      "id": "pulau_tertinggi",
+      "label": "Pulau dengan rata-rata tertinggi",
+      "nilai": "Jawa",
+      "satuan": null,
+      "catatan": "1,85× median nasional"
+    },
+    {
+      "id": "kota_prioritas_1",
+      "label": "Kota prioritas #1",
+      "nilai": "Jakarta",
+      "satuan": null,
+      "catatan": "Skor 0,70 (0–1)"
+    },
+    {
+      "id": "pct_tidak_sehat",
+      "label": "% hari tidak sehat (16 kota)",
+      "nilai": 8.8973,
+      "satuan": "%",
+      "catatan": "estimasi CAMS (cenderung lebih tinggi)"
+    },
+    {
+      "id": "hari_berbahaya",
+      "label": "Hari Berbahaya (ISPU > 300)",
+      "nilai": 61,
+      "satuan": "kota-hari",
+      "catatan": "estimasi CAMS (cenderung lebih tinggi); sebagian hasil ekstrapolasi"
+    },
+    {
+      "id": "anomali_2026",
+      "label": "Kota dengan lonjakan Okt 2026",
+      "nilai": "13/16",
+      "satuan": "kota",
+      "catatan": "perlu konfirmasi sumber eksternal"
+    },
+    {
+      "id": "validasi_bias",
+      "label": "Bias CAMS vs stasiun Jakarta",
+      "nilai": 38.89,
+      "satuan": "%",
+      "catatan": "Korelasi bulanan r = 0,81"
+    }
+  ],
+  "jawaban_pertanyaan": [
+    {
+      "id": "P1",
+      "pertanyaan": "Wilayah/kota mana yang paling sering mengalami hari tidak sehat?",
+      "jawaban": "Tiga kota dengan persentase hari tidak sehat tertinggi adalah **Bandung, Jakarta dan Surabaya** (46,9%, 44,8% dan 18,4%; estimasi CAMS (cenderung lebih tinggi)). Rata-rata ISPU ketiganya 2,01×, 1,97× dan 1,58× median nasional (50,6). Di tingkat pulau, **Jawa** memiliki rasio tertinggi, yaitu 1,85× median nasional (tanpa 2026: 2,21×). Jika 2026 dikeluarkan, tiga teratas menjadi Jakarta, Bandung dan Surabaya, sehingga kesimpulannya **tidak berubah**.",
+      "status_keyakinan": "Kuat",
+      "berubah_tanpa_2026": false,
+      "alasan_status": "Peringkat relatif konsisten dengan/tanpa 2026; pola bulanan CAMS tervalidasi (r bulanan 0,81). Jumlah hari absolut tidak dipakai sebagai klaim."
+    },
+    {
+      "id": "P2",
+      "pertanyaan": "Bagaimana pola musiman ISPU per pulau, dan kapan puncaknya?",
+      "jawaban": "Pada periode stabil 2023–2025, musim kemarau secara konsisten lebih buruk daripada musim hujan di **Sumatera, Kalimantan dan Sulawesi** (efek ≥ kecil, baik dengan maupun tanpa 2026): Sumatera 1,17× (r = 0,35, efek sedang; tiga bulan tertinggi Agu, Sep, Okt); Kalimantan 1,18× (r = 0,22, efek kecil; tiga bulan tertinggi Sep, Okt, Nov); Sulawesi 1,12× (r = 0,25, efek kecil; tiga bulan tertinggi Sep, Okt, Nov). Di Jawa, Bali & Nusa Tenggara dan Papua, efek musim tidak konsisten atau sangat kecil (Jawa 1,06×, r = 0,10; Bali & Nusa Tenggara 1,02×, r = 0,19; Papua 0,90×, r = -0,13). Bulan puncak pada 2023–2025: Sumatera Okt; Jawa Nov; Kalimantan Okt; Sulawesi Okt; Bali & Nusa Tenggara Nov; Papua Nov. Sumatera dan Kalimantan paling penting untuk diwaspadai karena di sanalah puncak musiman disertai episode ekstrem (bagian 3). Dengan 2026 disertakan, rasio kemarau/hujan Kalimantan naik menjadi 1,75×, tetapi arah kesimpulannya **tidak berubah**.",
+      "status_keyakinan": "Kuat",
+      "berubah_tanpa_2026": false,
+      "alasan_status": "Pola relatif (rasio kemarau/hujan) dengan uji Mann–Whitney; efek bertahan dengan dan tanpa 2026."
+    },
+    {
+      "id": "P3",
+      "pertanyaan": "Polutan apa yang paling sering menjadi parameter kritis?",
+      "jawaban": "**PM2.5** adalah parameter kritis yang paling sering muncul di setiap pulau: 63,9%–83,7% hari pada 2023–2025 (64,9%–81,4% untuk seluruh periode). Dominasi ini terkonfirmasi di stasiun DLH Jakarta (82,3% stasiun-hari). O3 berada di urutan kedua menurut CAMS (16,3%–35,6% hari pada 2023–2025), tetapi peran ini **kemungkinan dilebih-lebihkan**: di Jakarta, CAMS menjadikan O3 parameter kritis pada 30,1% hari, sedangkan stasiun hanya 3,0%. Korelasi antarpolutan di dalam kota hanya 0,25–0,56, jadi setiap polutan perlu dipantau sendiri. Kesimpulan tentang PM2.5 **tidak berubah** jika 2026 dikeluarkan.",
+      "status_keyakinan": "Kuat (PM2.5) / Indikatif (O3)",
+      "berubah_tanpa_2026": false,
+      "alasan_status": "Dominasi PM2.5 terkonfirmasi stasiun DLH Jakarta; porsi O3 berstatus Indikatif karena CAMS jauh lebih sering menandai O3 dibanding stasiun."
+    },
+    {
+      "id": "P4",
+      "pertanyaan": "Bagaimana tren 2023–2026, membaik atau memburuk?",
+      "jawaban": "**Periode stabil (Jan–Okt 2023→2025):** Bali & Nusa Tenggara dan Papua relatif datar (perubahan < 10%). Sumatera -14,8%; Jawa +12,8%; Kalimantan -16,3%; Sulawesi +15,5%. Kenaikan terbesar di tingkat kota terjadi di **Bandung** (+30,3%), dan penurunan terbesar di Palangka Raya (-31,8%). Di Jakarta, tren CAMS (-3,6%) dan stasiun DLH (-3,1%) sama-sama relatif datar (perubahan < 5%). Tren di kota lain belum bisa divalidasi. **Tahun 2026 (Indikatif):** dibanding rata-rata 2023–2025, Sumatera +40%; Jawa +3%; Kalimantan +141%; Sulawesi +22%; Bali & Nusa Tenggara +5%; Papua +44%. Kenaikan ini perlu dikonfirmasi dengan sumber eksternal (bagian 1.2).",
+      "status_keyakinan": "Sedang (2023–2025) / Indikatif (2026)",
+      "berubah_tanpa_2026": true,
+      "alasan_status": "Tren 2023–2025 tervalidasi hanya di Jakarta; lonjakan 2026 serentak di hampir semua kota sehingga perlu konfirmasi."
+    },
+    {
+      "id": "P5",
+      "pertanyaan": "Wilayah mana yang menjadi prioritas intervensi?",
+      "jawaban": "Kelompok prioritas **Tinggi**: Jakarta (0,70), Bandung (0,68), Palangka Raya (0,60), Surabaya (0,38) dan Jambi (0,22). Kelompok Sedang: Pontianak, Palembang, Pekanbaru, Makassar, Banjarmasin dan Palu. Kelompok Rendah: Timika, Denpasar, Manado, Jayapura dan Sorong. Dengan bobot disamakan: lima teratas **berubah 1 kota** (Jambi keluar, Pontianak masuk); korelasi peringkat ρ = 0,99. Tanpa data 2026: lima teratas **sama** (Jakarta, Bandung, Surabaya, Palangka Raya dan Jambi); korelasi peringkat ρ = 0,96.",
+      "status_keyakinan": "Sedang",
+      "berubah_tanpa_2026": false,
+      "alasan_status": "Skor berbasis normalisasi relatif. Lima teratas sama tanpa 2026; berubah 1 kota dengan bobot disamakan."
+    }
+  ],
+  "insight": [
+    {
+      "id": "I1",
+      "judul": "Jawa: polusi kronis sepanjang tahun",
+      "teks": "Pada 2023–2025, rata-rata ISPU Jawa 2,21× median nasional (1,85× jika 2026 disertakan). Bandung, Jakarta dan Surabaya adalah tiga kota dengan hari tidak sehat terbanyak, dan ketiganya berada di atas kuartil atas nasional pada 12 dari 12 bulan. Risikonya kronis, tidak hanya musiman.",
+      "status_keyakinan": "Kuat",
+      "alasan_status": "Peringkat relatif sama dengan/tanpa 2026; pola bulanan CAMS tervalidasi stasiun Jakarta.",
+      "sumber": "§2 P1, §5 kalender risiko; data/processed/ispu_harian_clean.csv, kalender_risiko.csv",
+      "angka_kunci": {
+        "rasio_jawa_thd_median": 1.8536,
+        "rasio_jawa_thd_median_stabil": 2.2084,
+        "kota_sepanjang_tahun": [
+          "Bandung",
+          "Jakarta",
+          "Surabaya"
+        ]
+      },
+      "pertanyaan_terkait": "P1"
+    },
+    {
+      "id": "I2",
+      "judul": "Sumatera–Kalimantan: risiko musiman di musim kemarau",
+      "teks": "Pada 2023–2025, rata-rata ISPU saat kemarau 1,17× musim hujan di Sumatera dan 1,18× di Kalimantan (efek sedang dan kecil), dan kedua pulau ini menyumbang 100,0% hari episode ISPU > 200 di luar Jawa pada 2023–2025 (99,1% pada 2026). Bulan puncak lokal yang paling sering muncul adalah Sep, Okt dan Nov, sehingga siaga perlu dimulai antara Jun dan Agu, tergantung kota.",
+      "status_keyakinan": "Kuat",
+      "alasan_status": "Rasio relatif dan uji Mann–Whitney; efek bertahan dengan dan tanpa 2026.",
+      "sumber": "§2 P2, §5 kalender risiko; data/processed/kalender_risiko.csv",
+      "angka_kunci": {
+        "rasio_kemarau_hujan_sumatera": 1.1654,
+        "rasio_kemarau_hujan_kalimantan": 1.1849,
+        "bulan_puncak": [
+          "Sep",
+          "Okt",
+          "Nov"
+        ],
+        "bulan_siaga_per_kota": {
+          "Pekanbaru": "Jun",
+          "Jambi": "Jul",
+          "Pontianak": "Jul",
+          "Banjarmasin": "Agu",
+          "Palembang": "Agu",
+          "Palangka Raya": "Agu"
+        }
+      },
+      "pertanyaan_terkait": "P2"
+    },
+    {
+      "id": "I3",
+      "judul": "Episode ekstrem terkonsentrasi di Kalimantan",
+      "teks": "Pada 2023–2025, Kalimantan menyumbang 52,2% hari episode ISPU > 200 (sampel kecil: 23 hari episode di 3 kota). Kota dengan hari episode terbanyak adalah Palangka Raya (12 hari) dan Jakarta (9 hari). Pada 2026 (Indikatif), pangsa Kalimantan naik menjadi 70,4%, dan episode terpanjang tercatat di Palangka Raya (63 hari). Jumlah hari episode memakai ambang absolut, jadi angkanya adalah estimasi CAMS (cenderung lebih tinggi).",
+      "status_keyakinan": "Sedang",
+      "alasan_status": "Bergantung pada ambang absolut 200, jumlah hari episode 2023–2025 sedikit, dan sebagian nilai hasil ekstrapolasi (> 500); perbandingan antarkota tetap informatif.",
+      "sumber": "§3 episode ekstrem; data/processed/episode_ekstrem.csv",
+      "angka_kunci": {
+        "pangsa_kalimantan_stabil_pct": 52.1739,
+        "episode_terpanjang_kota": "Palangka Raya",
+        "episode_terpanjang_hari": 63
+      },
+      "pertanyaan_terkait": "P1"
+    },
+    {
+      "id": "I4",
+      "judul": "PM2.5 adalah target utama pengendalian",
+      "teks": "PM2.5 menjadi parameter kritis pada 63,9%–83,7% hari di setiap pulau (2023–2025), dan dominasinya terkonfirmasi di stasiun DLH Jakarta (82,3%). Porsi O3 menurut CAMS (30,1% di Jakarta) jauh di atas stasiun (3,0%), sehingga peran O3 belum dapat dipastikan. Korelasi antarpolutan di dalam kota hanya 0,25–0,56, jadi menekan satu polutan tidak otomatis menurunkan polutan lain.",
+      "status_keyakinan": "Kuat",
+      "alasan_status": "Dominasi PM2.5 terkonfirmasi stasiun; klaim O3 Indikatif.",
+      "sumber": "§1.1, §1.3, §2 P3; data/processed/ispu_harian_clean.csv, jakarta_stasiun_clean.csv",
+      "angka_kunci": {
+        "pm25_min_pct": 63.8686,
+        "pm25_maks_pct": 83.7287,
+        "pm25_dlh_pct": 82.3,
+        "o3_cams_jakarta_pct": 30.1,
+        "o3_dlh_pct": 3.0
+      },
+      "pertanyaan_terkait": "P3"
+    },
+    {
+      "id": "I5",
+      "judul": "Lima kota prioritas tertinggi",
+      "teks": "Skor prioritas menempatkan Jakarta, Bandung, Palangka Raya, Surabaya dan Jambi di kelompok Tinggi. Lima teratas tidak berubah jika 2026 dikeluarkan (ρ = 0,96), dan berubah 1 kota jika bobot disamakan (ρ = 0,99).",
+      "status_keyakinan": "Sedang",
+      "alasan_status": "Skor relatif (min–max). Lima teratas sama tanpa 2026; berubah 1 kota dengan bobot disamakan.",
+      "sumber": "§4 skor prioritas; data/processed/insights.json (skor_prioritas)",
+      "angka_kunci": {
+        "top5": [
+          "Jakarta",
+          "Bandung",
+          "Palangka Raya",
+          "Surabaya",
+          "Jambi"
+        ],
+        "rho_bobot_sama": 0.9853,
+        "rho_tanpa_2026": 0.9618
+      },
+      "pertanyaan_terkait": "P5"
+    },
+    {
+      "id": "I6",
+      "judul": "Lonjakan 2026: serentak di hampir semua kota (perlu konfirmasi)",
+      "teks": "Pada Okt 2026, 13 dari 16 kota memiliki rata-rata ISPU ≥ 1,2× Okt 2023–2025, termasuk 6 dari 7 kota di wilayah yang biasanya bersih. Di tingkat pulau, perubahan Jan–Okt 2026 terhadap 2023–2025 terbesar terjadi di Kalimantan (+141%). Jambi berada di peringkat ke-3 dari 16 kota untuk kenaikan Okt (3,62×). Polanya mirip episode asap regional, tetapi bisa juga berasal dari perubahan input model.",
+      "status_keyakinan": "Indikatif",
+      "alasan_status": "Bergantung pada data 2026; kenaikan serentak termasuk wilayah bersih → perlu konfirmasi sumber eksternal.",
+      "sumber": "§1.2 anomali; §2 P4; data/processed/ispu_harian_clean.csv",
+      "angka_kunci": {
+        "kota_naik": 13,
+        "jumlah_kota": 16,
+        "kota_bersih_naik": 6,
+        "rasio_jambi_okt": 3.6159
+      },
+      "pertanyaan_terkait": "P4"
+    },
+    {
+      "id": "I7",
+      "judul": "CAMS cocok untuk pola, tetapi angka absolutnya terlalu tinggi",
+      "teks": "Terhadap stasiun DLH Jakarta, korelasi bulanan CAMS r = 0,81, tetapi CAMS lebih tinggi +38,9% dan menandai 517 hari tidak sehat, dibanding 62 hari menurut stasiun. Karena itu, dashboard menyajikan peringkat dan pola relatif, bukan jumlah hari absolut.",
+      "status_keyakinan": "Kuat",
+      "alasan_status": "Dihitung langsung dari dua sumber independen pada hari yang sama; hasil stabil pada uji sensitivitas Tahap 4.",
+      "sumber": "§1.1 validasi; data/processed/jakarta_stasiun_clean.csv",
+      "angka_kunci": {
+        "r_bulanan": 0.8129,
+        "bias_pct": 38.89,
+        "hari_ts_cams": 517,
+        "hari_ts_dlh": 62
+      },
+      "pertanyaan_terkait": null
+    },
+    {
+      "id": "I8",
+      "judul": "Tren 2023–2025: Bandung memburuk; di Jakarta, tren CAMS dan stasiun sama-sama relatif datar",
+      "teks": "Pada Jan–Okt 2023→2025, rata-rata ISPU Bandung berubah +30,3%, kenaikan terbesar di antara 16 kota. Di Jakarta, CAMS (-3,6%) dan stasiun (-3,1%) sama-sama relatif datar (perubahan < 5%), sehingga tren relatif CAMS dapat dipercaya di Jakarta. Kenaikan di Bandung belum bisa divalidasi dengan stasiun setempat.",
+      "status_keyakinan": "Sedang",
+      "alasan_status": "Periode stabil, tetapi tren hanya tervalidasi di Jakarta.",
+      "sumber": "§1.1, §2 P4; data/processed/ispu_harian_clean.csv",
+      "angka_kunci": {
+        "kota_naik": "Bandung",
+        "ubah_pct": 30.2568,
+        "ubah_cams_jakarta_pct": -3.5793,
+        "ubah_dlh_jakarta_pct": -3.0812
+      },
+      "pertanyaan_terkait": "P4"
+    }
+  ],
+  "rekomendasi": [
+    {
+      "id": "R1",
+      "wilayah": "Jawa",
+      "fokus": "Emisi perkotaan (PM2.5) sepanjang tahun",
+      "kota_sasaran": [
+        "Jakarta (#1, Tinggi)",
+        "Bandung (#2, Tinggi)",
+        "Surabaya (#4, Tinggi)"
+      ],
+      "judul": "Kendalikan PM2.5 perkotaan sepanjang tahun, diawali inventarisasi sumber emisi",
+      "aksi": [
+        "Lakukan inventarisasi emisi/analisis sumber PM2.5 di kota prioritas Tinggi. Dataset ini tidak memuat sumber emisi, jadi transportasi dan industri baru merupakan dugaan yang perlu dipastikan.",
+        "Berdasarkan hasil inventarisasi, perketat uji emisi kendaraan dan pengawasan cerobong industri/pembangkit, dengan sasaran utama PM2.5.",
+        "Siapkan peringatan kesehatan harian, terutama pada bulan puncak lokal: Bandung: Agu, Okt, Nov; Jakarta: Mei, Jun, Okt; Surabaya: Mar, Nov, Des.",
+        "Verifikasi tren kenaikan Bandung dengan data SPKU setempat sebelum menetapkan target penurunan."
+      ],
+      "waktu": "Sepanjang tahun (risiko kronis), intensif pada bulan puncak lokal",
+      "dasar_insight": [
+        "I1",
+        "I4",
+        "I5",
+        "I8"
+      ],
+      "pelaksana": "DLH provinsi/kota, Dinas Perhubungan, dinas kesehatan",
+      "indikator": "Penurunan rata-rata ISPU dan % hari tidak sehat menurut SPKU (bukan CAMS)"
+    },
+    {
+      "id": "R2",
+      "wilayah": "Sumatera–Kalimantan",
+      "fokus": "Peringatan dini & pencegahan karhutla",
+      "kota_sasaran": [
+        "Palangka Raya (#3, Tinggi)",
+        "Jambi (#5, Tinggi)",
+        "Pontianak (#6, Sedang)",
+        "Palembang (#7, Sedang)",
+        "Pekanbaru (#8, Sedang)",
+        "Banjarmasin (#10, Sedang)"
+      ],
+      "judul": "Aktifkan siaga karhutla satu bulan sebelum bulan puncak setiap kota",
+      "aksi": [
+        "Mulai siaga, patroli, dan pembasahan lahan gambut sesuai kalender risiko (Pekanbaru: Jun; Jambi dan Pontianak: Jul; Banjarmasin, Palembang dan Palangka Raya: Agu), sebelum bulan puncak (Sep, Okt dan Nov).",
+        "Bangun peringatan dini ISPU harian untuk masyarakat (sekolah, fasilitas kesehatan) saat ISPU mulai naik.",
+        "Koordinasikan penanganan lintas provinsi, karena episode asap terjadi bersamaan di beberapa kota.",
+        "Konfirmasi episode 2026 dengan data ISPU KLHK dan data hotspot karhutla (SiPongi/NASA FIRMS) sebelum dijadikan dasar evaluasi."
+      ],
+      "waktu": "Siaga Jun–Agu (per kota); puncak Sep, Okt dan Nov",
+      "dasar_insight": [
+        "I2",
+        "I3",
+        "I6"
+      ],
+      "pelaksana": "BPBD, Satgas Karhutla, DLH provinsi, dinas kesehatan",
+      "indikator": "Jumlah hotspot dan hari ISPU > 100 di SPKU pada musim kemarau dibanding tahun sebelumnya"
+    },
+    {
+      "id": "R3",
+      "wilayah": "Sulawesi, Bali & Nusa Tenggara, Papua",
+      "fokus": "Menjaga kualitas udara & menambah SPKU",
+      "kota_sasaran": [
+        "Makassar (#9, Sedang)",
+        "Palu (#11, Sedang)",
+        "Timika (#12, Rendah)",
+        "Denpasar (#13, Rendah)",
+        "Manado (#14, Rendah)",
+        "Jayapura (#15, Rendah)",
+        "Sorong (#16, Rendah)"
+      ],
+      "judul": "Jaga kualitas udara yang masih baik dan tambah stasiun pemantau",
+      "aksi": [
+        "Pertahankan kualitas udara lewat pengendalian emisi sejak dini, seiring pertumbuhan kota dan industri.",
+        "Tambah SPKU di kota-kota ini. Saat ini informasi kualitas udaranya hanya berasal dari estimasi model.",
+        "Cek ulang lonjakan Okt 2026 (6 dari 7 kota naik ≥ 1,2×) dengan data ISPU KLHK."
+      ],
+      "waktu": "Jangka menengah (penambahan SPKU); segera (konfirmasi data 2026)",
+      "dasar_insight": [
+        "I5",
+        "I6",
+        "I7"
+      ],
+      "pelaksana": "DLH provinsi/kota, KLHK",
+      "indikator": "Jumlah SPKU aktif dan ketersediaan data harian terbuka di setiap kota"
+    },
+    {
+      "id": "R4",
+      "wilayah": "Nasional",
+      "fokus": "Perluasan & keterbukaan data stasiun ISPU",
+      "kota_sasaran": [
+        "Semua 16 kota"
+      ],
+      "judul": "Buka dan standarkan data SPKU nasional untuk mengkalibrasi estimasi model",
+      "aksi": [
+        "Publikasikan data ISPU harian semua SPKU KLHK dan daerah dalam format terbuka (unduhan/API) yang seragam.",
+        "Standarkan penulisan parameter kritis. Di data DLH ditemukan kode angka dan nilai kosong.",
+        "Gunakan data stasiun untuk mengkalibrasi model. Bias CAMS di Jakarta +38,9% (517 vs 62 hari tidak sehat) menunjukkan bahwa estimasi model belum bisa menggantikan pengukuran."
+      ],
+      "waktu": "Jangka pendek–menengah",
+      "dasar_insight": [
+        "I4",
+        "I7"
+      ],
+      "pelaksana": "KLHK, DLH daerah, Satu Data Indonesia",
+      "indikator": "Jumlah kota dengan data SPKU terbuka; bias model terhadap stasiun"
+    }
+  ],
+  "skor_prioritas": {
+    "bobot": {
+      "pct_hari_tidak_sehat": 0.35,
+      "rata2_ispu": 0.25,
+      "hari_ispu_di_atas_200": 0.25,
+      "ispu_p95": 0.15
+    },
+    "komponen": {
+      "pct_hari_tidak_sehat": "% hari tidak sehat (ISPU > 100)",
+      "rata2_ispu": "Rata-rata ISPU",
+      "hari_ispu_di_atas_200": "Jumlah hari ISPU > 200",
+      "ispu_p95": "ISPU persentil 95"
+    },
+    "normalisasi": "min–max antar 16 kota",
+    "kelompok": "Tinggi = peringkat 1–5, Sedang = 6–11, Rendah = 12–16",
+    "kota": [
+      {
+        "peringkat": 1,
+        "kota": "Jakarta",
+        "pulau": "Jawa",
+        "kelompok": "Tinggi",
+        "skor": 0.6988,
+        "pct_hari_tidak_sehat": 44.7857,
+        "rata2_ispu": 99.9486,
+        "hari_ispu_di_atas_200": 9,
+        "ispu_p95": 160.0,
+        "norm_pct_hari_tidak_sehat": 0.9543,
+        "norm_rata2_ispu": 0.9799,
+        "norm_hari_ispu_di_atas_200": 0.1125,
+        "norm_ispu_p95": 0.611
+      },
+      {
+        "peringkat": 2,
+        "kota": "Bandung",
+        "pulau": "Jawa",
+        "kelompok": "Tinggi",
+        "skor": 0.678,
+        "pct_hari_tidak_sehat": 46.9286,
+        "rata2_ispu": 101.5321,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 142.0,
+        "norm_pct_hari_tidak_sehat": 1.0,
+        "norm_rata2_ispu": 1.0,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.5201
+      },
+      {
+        "peringkat": 3,
+        "kota": "Palangka Raya",
+        "pulau": "Kalimantan",
+        "kelompok": "Tinggi",
+        "skor": 0.6018,
+        "pct_hari_tidak_sehat": 9.0714,
+        "rata2_ispu": 65.0843,
+        "hari_ispu_di_atas_200": 80,
+        "ispu_p95": 237.05,
+        "norm_pct_hari_tidak_sehat": 0.1933,
+        "norm_rata2_ispu": 0.5365,
+        "norm_hari_ispu_di_atas_200": 1.0,
+        "norm_ispu_p95": 1.0
+      },
+      {
+        "peringkat": 4,
+        "kota": "Surabaya",
+        "pulau": "Jawa",
+        "kelompok": "Tinggi",
+        "skor": 0.3811,
+        "pct_hari_tidak_sehat": 18.4286,
+        "rata2_ispu": 80.005,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 121.0,
+        "norm_pct_hari_tidak_sehat": 0.3927,
+        "norm_rata2_ispu": 0.7262,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.414
+      },
+      {
+        "peringkat": 5,
+        "kota": "Jambi",
+        "pulau": "Sumatera",
+        "kelompok": "Tinggi",
+        "skor": 0.2218,
+        "pct_hari_tidak_sehat": 4.1429,
+        "rata2_ispu": 51.0793,
+        "hari_ispu_di_atas_200": 22,
+        "ispu_p95": 82.05,
+        "norm_pct_hari_tidak_sehat": 0.0883,
+        "norm_rata2_ispu": 0.3584,
+        "norm_hari_ispu_di_atas_200": 0.275,
+        "norm_ispu_p95": 0.2174
+      },
+      {
+        "peringkat": 6,
+        "kota": "Pontianak",
+        "pulau": "Kalimantan",
+        "kelompok": "Sedang",
+        "skor": 0.2184,
+        "pct_hari_tidak_sehat": 6.3571,
+        "rata2_ispu": 50.1621,
+        "hari_ispu_di_atas_200": 10,
+        "ispu_p95": 109.05,
+        "norm_pct_hari_tidak_sehat": 0.1355,
+        "norm_rata2_ispu": 0.3467,
+        "norm_hari_ispu_di_atas_200": 0.125,
+        "norm_ispu_p95": 0.3537
+      },
+      {
+        "peringkat": 7,
+        "kota": "Palembang",
+        "pulau": "Sumatera",
+        "kelompok": "Sedang",
+        "skor": 0.2003,
+        "pct_hari_tidak_sehat": 4.3571,
+        "rata2_ispu": 52.2186,
+        "hari_ispu_di_atas_200": 11,
+        "ispu_p95": 92.05,
+        "norm_pct_hari_tidak_sehat": 0.0928,
+        "norm_rata2_ispu": 0.3728,
+        "norm_hari_ispu_di_atas_200": 0.1375,
+        "norm_ispu_p95": 0.2679
+      },
+      {
+        "peringkat": 8,
+        "kota": "Pekanbaru",
+        "pulau": "Sumatera",
+        "kelompok": "Sedang",
+        "skor": 0.166,
+        "pct_hari_tidak_sehat": 3.3571,
+        "rata2_ispu": 55.0329,
+        "hari_ispu_di_atas_200": 2,
+        "ispu_p95": 82.0,
+        "norm_pct_hari_tidak_sehat": 0.0715,
+        "norm_rata2_ispu": 0.4086,
+        "norm_hari_ispu_di_atas_200": 0.025,
+        "norm_ispu_p95": 0.2171
+      },
+      {
+        "peringkat": 9,
+        "kota": "Makassar",
+        "pulau": "Sulawesi",
+        "kelompok": "Sedang",
+        "skor": 0.1197,
+        "pct_hari_tidak_sehat": 0.7857,
+        "rata2_ispu": 51.8021,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 68.05,
+        "norm_pct_hari_tidak_sehat": 0.0167,
+        "norm_rata2_ispu": 0.3675,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.1467
+      },
+      {
+        "peringkat": 10,
+        "kota": "Banjarmasin",
+        "pulau": "Kalimantan",
+        "kelompok": "Sedang",
+        "skor": 0.1122,
+        "pct_hari_tidak_sehat": 2.0714,
+        "rata2_ispu": 44.2036,
+        "hari_ispu_di_atas_200": 3,
+        "ispu_p95": 65.0,
+        "norm_pct_hari_tidak_sehat": 0.0441,
+        "norm_rata2_ispu": 0.2709,
+        "norm_hari_ispu_di_atas_200": 0.0375,
+        "norm_ispu_p95": 0.1313
+      },
+      {
+        "peringkat": 11,
+        "kota": "Palu",
+        "pulau": "Sulawesi",
+        "kelompok": "Sedang",
+        "skor": 0.0657,
+        "pct_hari_tidak_sehat": 0.0714,
+        "rata2_ispu": 39.3614,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 56.0,
+        "norm_pct_hari_tidak_sehat": 0.0015,
+        "norm_rata2_ispu": 0.2093,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.0858
+      },
+      {
+        "peringkat": 12,
+        "kota": "Timika",
+        "pulau": "Papua",
+        "kelompok": "Rendah",
+        "skor": 0.0607,
+        "pct_hari_tidak_sehat": 1.2143,
+        "rata2_ispu": 33.8721,
+        "hari_ispu_di_atas_200": 1,
+        "ispu_p95": 57.0,
+        "norm_pct_hari_tidak_sehat": 0.0259,
+        "norm_rata2_ispu": 0.1395,
+        "norm_hari_ispu_di_atas_200": 0.0125,
+        "norm_ispu_p95": 0.0909
+      },
+      {
+        "peringkat": 13,
+        "kota": "Denpasar",
+        "pulau": "Bali & Nusa Tenggara",
+        "kelompok": "Rendah",
+        "skor": 0.0574,
+        "pct_hari_tidak_sehat": 0.0,
+        "rata2_ispu": 36.6643,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 57.0,
+        "norm_pct_hari_tidak_sehat": 0.0,
+        "norm_rata2_ispu": 0.175,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.0909
+      },
+      {
+        "peringkat": 14,
+        "kota": "Manado",
+        "pulau": "Sulawesi",
+        "kelompok": "Rendah",
+        "skor": 0.0528,
+        "pct_hari_tidak_sehat": 0.3571,
+        "rata2_ispu": 34.8736,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 55.0,
+        "norm_pct_hari_tidak_sehat": 0.0076,
+        "norm_rata2_ispu": 0.1523,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.0808
+      },
+      {
+        "peringkat": 15,
+        "kota": "Jayapura",
+        "pulau": "Papua",
+        "kelompok": "Rendah",
+        "skor": 0.0065,
+        "pct_hari_tidak_sehat": 0.0,
+        "rata2_ispu": 24.9486,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 39.0,
+        "norm_pct_hari_tidak_sehat": 0.0,
+        "norm_rata2_ispu": 0.026,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.0
+      },
+      {
+        "peringkat": 16,
+        "kota": "Sorong",
+        "pulau": "Papua",
+        "kelompok": "Rendah",
+        "skor": 0.0063,
+        "pct_hari_tidak_sehat": 0.4286,
+        "rata2_ispu": 22.9014,
+        "hari_ispu_di_atas_200": 0,
+        "ispu_p95": 43.05,
+        "norm_pct_hari_tidak_sehat": 0.0091,
+        "norm_rata2_ispu": 0.0,
+        "norm_hari_ispu_di_atas_200": 0.0,
+        "norm_ispu_p95": 0.0204
+      }
+    ],
+    "sensitivitas": {
+      "bobot_disamakan": {
+        "top5": [
+          "Palangka Raya",
+          "Jakarta",
+          "Bandung",
+          "Surabaya",
+          "Pontianak"
+        ],
+        "rho_peringkat": 0.9853,
+        "perbedaan_top5": [
+          "Jambi",
+          "Pontianak"
+        ]
+      },
+      "tanpa_2026": {
+        "top5": [
+          "Jakarta",
+          "Bandung",
+          "Surabaya",
+          "Palangka Raya",
+          "Jambi"
+        ],
+        "rho_peringkat": 0.9618,
+        "perbedaan_top5": []
+      }
+    }
+  },
+  "kalender_risiko": {
+    "periode": "2023–2025",
+    "ambang_kuartil_atas_nasional": 53.7111,
+    "keterangan": "● = di atas kuartil atas nasional; ○ = termasuk 3 bulan tertinggi kota itu sendiri",
+    "bulan_siaga_per_kota": {
+      "Pekanbaru": "Jun",
+      "Jambi": "Jul",
+      "Pontianak": "Jul",
+      "Banjarmasin": "Agu",
+      "Palembang": "Agu",
+      "Palangka Raya": "Agu"
+    },
+    "bulan_puncak_sumatera_kalimantan": [
+      "Sep",
+      "Okt",
+      "Nov"
+    ],
+    "kota": [
+      {
+        "pulau": "Bali & Nusa Tenggara",
+        "kota": "Denpasar",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Feb, Mar, Nov"
+      },
+      {
+        "pulau": "Jawa",
+        "kota": "Bandung",
+        "jumlah_bulan_risiko_nasional": 12,
+        "bulan_risiko_nasional": "Jan, Feb, Mar, Apr, Mei, Jun, Jul, Agu, Sep, Okt, Nov, Des",
+        "bulan_puncak_lokal": "Agu, Okt, Nov"
+      },
+      {
+        "pulau": "Jawa",
+        "kota": "Jakarta",
+        "jumlah_bulan_risiko_nasional": 12,
+        "bulan_risiko_nasional": "Jan, Feb, Mar, Apr, Mei, Jun, Jul, Agu, Sep, Okt, Nov, Des",
+        "bulan_puncak_lokal": "Mei, Jun, Okt"
+      },
+      {
+        "pulau": "Jawa",
+        "kota": "Surabaya",
+        "jumlah_bulan_risiko_nasional": 12,
+        "bulan_risiko_nasional": "Jan, Feb, Mar, Apr, Mei, Jun, Jul, Agu, Sep, Okt, Nov, Des",
+        "bulan_puncak_lokal": "Mar, Nov, Des"
+      },
+      {
+        "pulau": "Kalimantan",
+        "kota": "Banjarmasin",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Sep, Okt, Nov"
+      },
+      {
+        "pulau": "Kalimantan",
+        "kota": "Palangka Raya",
+        "jumlah_bulan_risiko_nasional": 1,
+        "bulan_risiko_nasional": "Okt",
+        "bulan_puncak_lokal": "Sep, Okt, Nov"
+      },
+      {
+        "pulau": "Kalimantan",
+        "kota": "Pontianak",
+        "jumlah_bulan_risiko_nasional": 1,
+        "bulan_risiko_nasional": "Sep",
+        "bulan_puncak_lokal": "Agu, Sep, Nov"
+      },
+      {
+        "pulau": "Papua",
+        "kota": "Jayapura",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Jul, Agu, Sep"
+      },
+      {
+        "pulau": "Papua",
+        "kota": "Sorong",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Feb, Sep, Okt"
+      },
+      {
+        "pulau": "Papua",
+        "kota": "Timika",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Feb, Nov, Des"
+      },
+      {
+        "pulau": "Sulawesi",
+        "kota": "Makassar",
+        "jumlah_bulan_risiko_nasional": 2,
+        "bulan_risiko_nasional": "Okt, Nov",
+        "bulan_puncak_lokal": "Jun, Okt, Nov"
+      },
+      {
+        "pulau": "Sulawesi",
+        "kota": "Manado",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Jul, Sep, Okt"
+      },
+      {
+        "pulau": "Sulawesi",
+        "kota": "Palu",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Okt, Nov, Des"
+      },
+      {
+        "pulau": "Sumatera",
+        "kota": "Jambi",
+        "jumlah_bulan_risiko_nasional": 0,
+        "bulan_risiko_nasional": "",
+        "bulan_puncak_lokal": "Agu, Sep, Okt"
+      },
+      {
+        "pulau": "Sumatera",
+        "kota": "Palembang",
+        "jumlah_bulan_risiko_nasional": 3,
+        "bulan_risiko_nasional": "Sep, Okt, Nov",
+        "bulan_puncak_lokal": "Sep, Okt, Nov"
+      },
+      {
+        "pulau": "Sumatera",
+        "kota": "Pekanbaru",
+        "jumlah_bulan_risiko_nasional": 5,
+        "bulan_risiko_nasional": "Jun, Jul, Agu, Sep, Okt",
+        "bulan_puncak_lokal": "Jul, Agu, Sep"
+      }
+    ]
+  },
+  "episode_ekstrem": {
+    "ambang": 200,
+    "ringkasan": [
+      {
+        "periode": "2023–2025",
+        "jumlah_episode": 14,
+        "total_hari": 23,
+        "jumlah_kota": 3,
+        "durasi_terpanjang": 4,
+        "puncak_tertinggi": 322.0
+      },
+      {
+        "periode": "2026",
+        "jumlah_episode": 27,
+        "total_hari": 115,
+        "jumlah_kota": 7,
+        "durasi_terpanjang": 63,
+        "puncak_tertinggi": 1244.0
+      }
+    ],
+    "file": "data/processed/episode_ekstrem.csv"
+  },
+  "anomali_2026": {
+    "bulan": "Okt",
+    "tahun": 2026,
+    "ambang_naik": 1.2,
+    "kota_naik": 13,
+    "jumlah_kota": 16,
+    "kota_bersih_naik": 6,
+    "status": "perlu konfirmasi sumber eksternal",
+    "per_kota": [
+      {
+        "kota": "Denpasar",
+        "pulau": "Bali & Nusa Tenggara",
+        "rata2_acuan": 38.6774,
+        "rata2_2026": 44.4516,
+        "rasio": 1.1493,
+        "naik": false
+      },
+      {
+        "kota": "Bandung",
+        "pulau": "Jawa",
+        "rata2_acuan": 104.7634,
+        "rata2_2026": 138.8065,
+        "rasio": 1.325,
+        "naik": true
+      },
+      {
+        "kota": "Jakarta",
+        "pulau": "Jawa",
+        "rata2_acuan": 116.3656,
+        "rata2_2026": 102.129,
+        "rasio": 0.8777,
+        "naik": false
+      },
+      {
+        "kota": "Surabaya",
+        "pulau": "Jawa",
+        "rata2_acuan": 85.0645,
+        "rata2_2026": 97.8065,
+        "rasio": 1.1498,
+        "naik": false
+      },
+      {
+        "kota": "Banjarmasin",
+        "pulau": "Kalimantan",
+        "rata2_acuan": 51.8065,
+        "rata2_2026": 126.6452,
+        "rasio": 2.4446,
+        "naik": true
+      },
+      {
+        "kota": "Palangka Raya",
+        "pulau": "Kalimantan",
+        "rata2_acuan": 74.7419,
+        "rata2_2026": 728.4516,
+        "rasio": 9.7462,
+        "naik": true
+      },
+      {
+        "kota": "Pontianak",
+        "pulau": "Kalimantan",
+        "rata2_acuan": 44.172,
+        "rata2_2026": 103.6452,
+        "rasio": 2.3464,
+        "naik": true
+      },
+      {
+        "kota": "Jayapura",
+        "pulau": "Papua",
+        "rata2_acuan": 25.3226,
+        "rata2_2026": 51.5806,
+        "rasio": 2.0369,
+        "naik": true
+      },
+      {
+        "kota": "Sorong",
+        "pulau": "Papua",
+        "rata2_acuan": 21.7097,
+        "rata2_2026": 79.3226,
+        "rasio": 3.6538,
+        "naik": true
+      },
+      {
+        "kota": "Timika",
+        "pulau": "Papua",
+        "rata2_acuan": 32.172,
+        "rata2_2026": 106.5484,
+        "rasio": 3.3118,
+        "naik": true
+      },
+      {
+        "kota": "Makassar",
+        "pulau": "Sulawesi",
+        "rata2_acuan": 57.0323,
+        "rata2_2026": 92.129,
+        "rasio": 1.6154,
+        "naik": true
+      },
+      {
+        "kota": "Manado",
+        "pulau": "Sulawesi",
+        "rata2_acuan": 40.957,
+        "rata2_2026": 73.8387,
+        "rasio": 1.8028,
+        "naik": true
+      },
+      {
+        "kota": "Palu",
+        "pulau": "Sulawesi",
+        "rata2_acuan": 42.7634,
+        "rata2_2026": 80.6452,
+        "rasio": 1.8858,
+        "naik": true
+      },
+      {
+        "kota": "Jambi",
+        "pulau": "Sumatera",
+        "rata2_acuan": 51.3763,
+        "rata2_2026": 185.7742,
+        "rasio": 3.6159,
+        "naik": true
+      },
+      {
+        "kota": "Palembang",
+        "pulau": "Sumatera",
+        "rata2_acuan": 63.6129,
+        "rata2_2026": 171.0645,
+        "rasio": 2.6891,
+        "naik": true
+      },
+      {
+        "kota": "Pekanbaru",
+        "pulau": "Sumatera",
+        "rata2_acuan": 54.3333,
+        "rata2_2026": 105.2258,
+        "rasio": 1.9367,
+        "naik": true
+      }
+    ]
+  },
+  "validasi": {
+    "jumlah_hari": 1033,
+    "jumlah_bulan": 34,
+    "tanggal_awal": "2023-01-01",
+    "tanggal_akhir": "2025-11-30",
+    "r_pearson_harian": 0.527,
+    "rho_spearman_harian": 0.5795,
+    "r_pearson_bulanan": 0.8129,
+    "rata2_cams": 102.577,
+    "rata2_dlh": 73.8548,
+    "bias_pct": 38.89,
+    "mae": 30.358,
+    "pct_hari_cams_lebih_tinggi": 88.2865,
+    "hari_tidak_sehat_cams": 517,
+    "hari_tidak_sehat_dlh": 62,
+    "hari_tidak_sehat_keduanya": 55,
+    "pct_kategori_sama": 44.7241,
+    "faktor_khusus_jakarta": 0.72,
+    "tren_searah": true,
+    "deskripsi_tren": "sama-sama relatif datar (perubahan < 5%)",
+    "ubah_dlh_pct": -3.0812,
+    "ubah_cams_pct": -3.5793,
+    "pct_hari_tidak_sehat_cams_jakarta": 50.0484,
+    "pct_hari_tidak_sehat_cams_diskalakan_jakarta": 13.5528,
+    "pct_hari_tidak_sehat_dlh_jakarta": 6.0019,
+    "komposisi_parameter_kritis_jakarta": [
+      {
+        "parameter": "CO",
+        "CAMS Jakarta (% hari)": 3.6,
+        "Stasiun DLH (% stasiun-hari)": 0.0
+      },
+      {
+        "parameter": "NO2",
+        "CAMS Jakarta (% hari)": 2.0,
+        "Stasiun DLH (% stasiun-hari)": 1.4
+      },
+      {
+        "parameter": "O3",
+        "CAMS Jakarta (% hari)": 30.1,
+        "Stasiun DLH (% stasiun-hari)": 3.0
+      },
+      {
+        "parameter": "PM10",
+        "CAMS Jakarta (% hari)": 0.0,
+        "Stasiun DLH (% stasiun-hari)": 6.4
+      },
+      {
+        "parameter": "PM2.5",
+        "CAMS Jakarta (% hari)": 64.3,
+        "Stasiun DLH (% stasiun-hari)": 82.3
+      },
+      {
+        "parameter": "SO2",
+        "CAMS Jakarta (% hari)": 0.0,
+        "Stasiun DLH (% stasiun-hari)": 6.9
+      }
+    ]
+  },
+  "musim": {
+    "pulau_konsisten": [
+      "Sumatera",
+      "Kalimantan",
+      "Sulawesi"
+    ],
+    "per_pulau": [
+      {
+        "pulau": "Sumatera",
+        "bulan_puncak_stabil": "Okt",
+        "3_bulan_tertinggi_stabil": "Agu, Sep, Okt",
+        "bulan_puncak_semua": "Okt",
+        "rasio_kemarau_hujan_stabil": 1.1654,
+        "r_efek_stabil": 0.3509,
+        "p_stabil": 0.0,
+        "rasio_kemarau_hujan_semua": 1.3291,
+        "r_efek_semua": 0.3918
+      },
+      {
+        "pulau": "Jawa",
+        "bulan_puncak_stabil": "Nov",
+        "3_bulan_tertinggi_stabil": "Okt, Nov, Des",
+        "bulan_puncak_semua": "Okt",
+        "rasio_kemarau_hujan_stabil": 1.0571,
+        "r_efek_stabil": 0.1048,
+        "p_stabil": 0.0,
+        "rasio_kemarau_hujan_semua": 1.0741,
+        "r_efek_semua": 0.1333
+      },
+      {
+        "pulau": "Kalimantan",
+        "bulan_puncak_stabil": "Okt",
+        "3_bulan_tertinggi_stabil": "Sep, Okt, Nov",
+        "bulan_puncak_semua": "Okt",
+        "rasio_kemarau_hujan_stabil": 1.1849,
+        "r_efek_stabil": 0.2206,
+        "p_stabil": 0.0,
+        "rasio_kemarau_hujan_semua": 1.7512,
+        "r_efek_semua": 0.2616
+      },
+      {
+        "pulau": "Sulawesi",
+        "bulan_puncak_stabil": "Okt",
+        "3_bulan_tertinggi_stabil": "Sep, Okt, Nov",
+        "bulan_puncak_semua": "Okt",
+        "rasio_kemarau_hujan_stabil": 1.1222,
+        "r_efek_stabil": 0.2544,
+        "p_stabil": 0.0,
+        "rasio_kemarau_hujan_semua": 1.1725,
+        "r_efek_semua": 0.2932
+      },
+      {
+        "pulau": "Bali & Nusa Tenggara",
+        "bulan_puncak_stabil": "Nov",
+        "3_bulan_tertinggi_stabil": "Feb, Mar, Nov",
+        "bulan_puncak_semua": "Nov",
+        "rasio_kemarau_hujan_stabil": 1.0187,
+        "r_efek_stabil": 0.1874,
+        "p_stabil": 0.0,
+        "rasio_kemarau_hujan_semua": 1.0278,
+        "r_efek_semua": 0.1929
+      },
+      {
+        "pulau": "Papua",
+        "bulan_puncak_stabil": "Nov",
+        "3_bulan_tertinggi_stabil": "Feb, Nov, Des",
+        "bulan_puncak_semua": "Okt",
+        "rasio_kemarau_hujan_stabil": 0.8985,
+        "r_efek_stabil": -0.128,
+        "p_stabil": 0.0,
+        "rasio_kemarau_hujan_semua": 1.0152,
+        "r_efek_semua": -0.065
+      }
+    ]
+  },
+  "keterbatasan": [
+    {
+      "kode": "A",
+      "judul": "Bias absolut CAMS",
+      "teks": "CAMS cocok secara pola (r bulanan 0,81), tetapi lebih tinggi +38,9% dibanding stasiun DLH Jakarta (517 vs 62 hari tidak sehat). Insight disajikan secara relatif. Faktor koreksi 0,720 hanya berlaku untuk Jakarta dan tidak diterapkan ke kota lain.",
+      "dampak": "Jumlah hari tidak sehat absolut kemungkinan terlalu tinggi"
+    },
+    {
+      "kode": "B",
+      "judul": "Lonjakan 2026 perlu konfirmasi",
+      "teks": "Pada Okt 2026, 13 dari 16 kota naik ≥ 1,2×, termasuk 6 dari 7 kota di wilayah bersih. Kemungkinan perubahan input model belum dapat disingkirkan. Status: perlu konfirmasi sumber eksternal.",
+      "dampak": "Semua insight 2026 berstatus Indikatif"
+    },
+    {
+      "kode": "C",
+      "judul": "Korelasi antarpolutan",
+      "teks": "Korelasi di dalam kota 0,25–0,56; korelasi gabungan (0,67–0,96) terdongkrak oleh perbedaan antarkota dan tidak dipakai.",
+      "dampak": "Polutan perlu dipantau sendiri-sendiri"
+    },
+    {
+      "kode": "D",
+      "judul": "Estimasi model, bukan pengukuran",
+      "teks": "Data utama adalah reanalisis CAMS dengan resolusi ±40 km. Satu titik grid mewakili satu kota, sehingga variasi di dalam kota tidak tertangkap.",
+      "dampak": "Cocok untuk perbandingan antarwilayah, bukan untuk angka harian yang presisi"
+    },
+    {
+      "kode": "E",
+      "judul": "Tanpa HC",
+      "teks": "Parameter HC tidak tersedia di CAMS, sehingga ISPU dihitung dari 6 parameter, bukan 7.",
+      "dampak": "ISPU bisa sedikit lebih rendah pada hari ketika HC seharusnya menjadi parameter kritis"
+    },
+    {
+      "kode": "F",
+      "judul": "Validasi hanya di Jakarta",
+      "teks": "Data stasiun terbuka hanya tersedia untuk 5 SPKU DLH Jakarta (293 stasiun-hari tidak tercatat dalam rentang tanggalnya). Bias di kota lain tidak diketahui.",
+      "dampak": "Tingkat kepercayaan di luar Jakarta lebih rendah"
+    },
+    {
+      "kode": "G",
+      "judul": "Nilai ekstrapolasi",
+      "teks": "33 hari memiliki ISPU > 500 (di luar tabel Permen LHK P.14/2020), sehingga nilainya hasil ekstrapolasi linear.",
+      "dampak": "Besaran puncak ekstrem bersifat perkiraan"
+    },
+    {
+      "kode": "H",
+      "judul": "Definisi musim seragam",
+      "teks": "Musim kemarau didefinisikan Mei–Okt untuk semua pulau. Kota yang puncaknya jatuh setelah bulan itu (mis. Nov) membuat rasio kemarau/hujan cenderung lebih kecil dari kenyataan.",
+      "dampak": "Efek musim kemungkinan diremehkan, bukan dilebih-lebihkan"
+    }
+  ]
+}

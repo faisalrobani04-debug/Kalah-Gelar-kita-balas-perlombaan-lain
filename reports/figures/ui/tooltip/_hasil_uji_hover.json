@@ -1,0 +1,2179 @@
+{
+ "beranda/1": {
+  "kind": "garis",
+  "kandidat": 46,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Mei 2025● Rata-rata ISPU  50,9 ISPU● Kategori  Sedangrata-rata semua kota terpilih · estimasi CAMS",
+    "harap": "Mei 2025 ● Rata-rata ISPU  50,9 ISPU ● Kategori  Sedang rata-rata semua kota terpilih · estimasi CAMS",
+    "nilai": 50.85,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sep 2025● Rata-rata ISPU  52,5 ISPU● Kategori  Sedangrata-rata semua kota terpilih · estimasi CAMS",
+    "harap": "Sep 2025 ● Rata-rata ISPU  52,5 ISPU ● Kategori  Sedang rata-rata semua kota terpilih · estimasi CAMS",
+    "nilai": 52.53,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Feb 2026● Rata-rata ISPU  47,0 ISPU● Kategori  Baikrata-rata semua kota terpilih · estimasi CAMS◆ Indikatif – perlu konfirmasi",
+    "harap": "Feb 2026 ● Rata-rata ISPU  47,0 ISPU ● Kategori  Baik rata-rata semua kota terpilih · estimasi CAMS ◆ Indikatif – perlu konfirmasi",
+    "nilai": 47.05,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jan 2024● Rata-rata ISPU  38,8 ISPU● Kategori  Baikrata-rata semua kota terpilih · estimasi CAMS",
+    "harap": "Jan 2024 ● Rata-rata ISPU  38,8 ISPU ● Kategori  Baik rata-rata semua kota terpilih · estimasi CAMS",
+    "nilai": 38.77,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Des 2023● Rata-rata ISPU  46,4 ISPU● Kategori  Baikrata-rata semua kota terpilih · estimasi CAMS",
+    "harap": "Des 2023 ● Rata-rata ISPU  46,4 ISPU ● Kategori  Baik rata-rata semua kota terpilih · estimasi CAMS",
+    "nilai": 46.41,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "beranda/2": {
+  "kind": "radar",
+  "kandidat": 6,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "SO₂ · 19% dari kota terburuk● Rata-rata sub-indeks  7,7Kota terburuk  40,616 kota terpilih",
+    "harap": "SO₂ · 19% dari kota terburuk ● Rata-rata sub-indeks  7,7 Kota terburuk  40,6 16 kota terpilih",
+    "nilai": 18.947482944155297,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "CO · 27% dari kota terburuk● Rata-rata sub-indeks  12,7Kota terburuk  46,516 kota terpilih",
+    "harap": "CO · 27% dari kota terburuk ● Rata-rata sub-indeks  12,7 Kota terburuk  46,5 16 kota terpilih",
+    "nilai": 27.35197090495722,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "PM2.5 · 50% dari kota terburuk● Rata-rata sub-indeks  50,6Kota terburuk  101,016 kota terpilih",
+    "harap": "PM2.5 · 50% dari kota terburuk ● Rata-rata sub-indeks  50,6 Kota terburuk  101,0 16 kota terpilih",
+    "nilai": 50.0672465837675,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "PM10 · 44% dari kota terburuk● Rata-rata sub-indeks  25,4Kota terburuk  58,116 kota terpilih",
+    "harap": "PM10 · 44% dari kota terburuk ● Rata-rata sub-indeks  25,4 Kota terburuk  58,1 16 kota terpilih",
+    "nilai": 43.65214557172199,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "NO₂ · 26% dari kota terburuk● Rata-rata sub-indeks  15,1Kota terburuk  57,516 kota terpilih",
+    "harap": "NO₂ · 26% dari kota terburuk ● Rata-rata sub-indeks  15,1 Kota terburuk  57,5 16 kota terpilih",
+    "nilai": 26.227728492619654,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "kondisi-udara/1": {
+  "kind": "batang",
+  "kandidat": 49,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sorong (Papua)● Sedang  3,4%Peringkat  12 dari 16 · % hari tidak sehat48 dari 1.400 hari · estimasi CAMS",
+    "harap": "Sorong (Papua) ● Sedang  3,4% Peringkat  12 dari 16 · % hari tidak sehat 48 dari 1.400 hari · estimasi CAMS",
+    "nilai": 3.428571428571429,
+    "efek": {
+     "redup": 79,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jambi (Sumatera)● Baik  62,8%Peringkat  7 dari 16 · % hari tidak sehat879 dari 1.400 hari · estimasi CAMS",
+    "harap": "Jambi (Sumatera) ● Baik  62,8% Peringkat  7 dari 16 · % hari tidak sehat 879 dari 1.400 hari · estimasi CAMS",
+    "nilai": 62.78571428571429,
+    "efek": {
+     "redup": 79,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Makassar (Sulawesi)● Baik  39,2%Peringkat  11 dari 16 · % hari tidak sehat549 dari 1.400 hari · estimasi CAMS",
+    "harap": "Makassar (Sulawesi) ● Baik  39,2% Peringkat  11 dari 16 · % hari tidak sehat 549 dari 1.400 hari · estimasi CAMS",
+    "nilai": 39.214285714285715,
+    "efek": {
+     "redup": 79,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Banjarmasin (Kalimantan)● Tidak Sehat  1,9%Peringkat  9 dari 16 · % hari tidak sehat26 dari 1.400 hari · estimasi CAMS",
+    "harap": "Banjarmasin (Kalimantan) ● Tidak Sehat  1,9% Peringkat  9 dari 16 · % hari tidak sehat 26 dari 1.400 hari · estimasi CAMS",
+    "nilai": 1.8571428571428572,
+    "efek": {
+     "redup": 79,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Palembang (Sumatera)● Sangat Tidak Sehat  0,8%Peringkat  6 dari 16 · % hari tidak sehat11 dari 1.400 hari · estimasi CAMS",
+    "harap": "Palembang (Sumatera) ● Sangat Tidak Sehat  0,8% Peringkat  6 dari 16 · % hari tidak sehat 11 dari 1.400 hari · estimasi CAMS",
+    "nilai": 0.7857142857142858,
+    "efek": {
+     "redup": 79,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "kondisi-udara/2": {
+  "kind": "batang",
+  "kandidat": 64,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Surabaya · 2023 (Jan–Okt)● Rata-rata ISPU  74,2 ISPU● Kategori  Sedang",
+    "harap": "Surabaya · 2023 (Jan–Okt) ● Rata-rata ISPU  74,2 ISPU ● Kategori  Sedang",
+    "nilai": 74.20065789473684,
+    "efek": {
+     "redup": 63,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Pekanbaru · 2026 (Jan–Okt)● Rata-rata ISPU  67,3 ISPU● Kategori  Sedang+34,2% dibanding 2025◆ Indikatif – perlu konfirmasi",
+    "harap": "Pekanbaru · 2026 (Jan–Okt) ● Rata-rata ISPU  67,3 ISPU ● Kategori  Sedang +34,2% dibanding 2025 ◆ Indikatif – perlu konfirmasi",
+    "nilai": 67.26644736842105,
+    "efek": {
+     "redup": 63,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Makassar · 2026 (Jan–Okt)● Rata-rata ISPU  56,9 ISPU● Kategori  Sedang-0,8% dibanding 2025◆ Indikatif – perlu konfirmasi",
+    "harap": "Makassar · 2026 (Jan–Okt) ● Rata-rata ISPU  56,9 ISPU ● Kategori  Sedang -0,8% dibanding 2025 ◆ Indikatif – perlu konfirmasi",
+    "nilai": 56.9078947368421,
+    "efek": {
+     "redup": 63,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jakarta · 2024 (Jan–Okt)● Rata-rata ISPU  104,4 ISPU● Kategori  Tidak Sehat-0,4% dibanding 2023",
+    "harap": "Jakarta · 2024 (Jan–Okt) ● Rata-rata ISPU  104,4 ISPU ● Kategori  Tidak Sehat -0,4% dibanding 2023",
+    "nilai": 104.44918032786886,
+    "efek": {
+     "redup": 63,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Palembang · 2023 (Jan–Okt)● Rata-rata ISPU  56,5 ISPU● Kategori  Sedang",
+    "harap": "Palembang · 2023 (Jan–Okt) ● Rata-rata ISPU  56,5 ISPU ● Kategori  Sedang",
+    "nilai": 56.51973684210526,
+    "efek": {
+     "redup": 63,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "kondisi-udara/3": {
+  "kind": "box_h",
+  "kandidat": 6,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jawa● Median  92 ISPUKuartil 1–3  74–110Maksimum  232Pencilan  66 hari● Kategori  Sedang4.200 kota-hari · median menentukan kategori",
+    "harap": "Jawa ● Median  92 ISPU Kuartil 1–3  74–110 Maksimum  232 Pencilan  66 hari ● Kategori  Sedang 4.200 kota-hari · median menentukan kategori",
+    "nilai": 92,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Papua● Median  23 ISPUKuartil 1–3  19–31Maksimum  208Pencilan  285 hari● Kategori  Baik4.200 kota-hari · median menentukan kategori",
+    "harap": "Papua ● Median  23 ISPU Kuartil 1–3  19–31 Maksimum  208 Pencilan  285 hari ● Kategori  Baik 4.200 kota-hari · median menentukan kategori",
+    "nilai": 23,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sumatera● Median  50 ISPUKuartil 1–3  40–56Maksimum  289Pencilan  234 hari● Kategori  Baik4.200 kota-hari · median menentukan kategori",
+    "harap": "Sumatera ● Median  50 ISPU Kuartil 1–3  40–56 Maksimum  289 Pencilan  234 hari ● Kategori  Baik 4.200 kota-hari · median menentukan kategori",
+    "nilai": 50,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Kalimantan● Median  38 ISPUKuartil 1–3  30–51Maksimum  1.244Pencilan  301 hari● Kategori  Baik4.200 kota-hari · median menentukan kategori",
+    "harap": "Kalimantan ● Median  38 ISPU Kuartil 1–3  30–51 Maksimum  1.244 Pencilan  301 hari ● Kategori  Baik 4.200 kota-hari · median menentukan kate",
+    "nilai": 38,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sulawesi● Median  40 ISPUKuartil 1–3  31–52Maksimum  138Pencilan  55 hari● Kategori  Baik4.200 kota-hari · median menentukan kategori",
+    "harap": "Sulawesi ● Median  40 ISPU Kuartil 1–3  31–52 Maksimum  138 Pencilan  55 hari ● Kategori  Baik 4.200 kota-hari · median menentukan kategori",
+    "nilai": 40,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "kondisi-udara/4": {
+  "kind": "garis_multi",
+  "kandidat": 276,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Agu 2025● Kalimantan  43,7 ISPU● Kategori  Baikrata-rata semua kota di pulau ini · estimasi CAMS",
+    "harap": "Agu 2025 ● Kalimantan  43,7 ISPU ● Kategori  Baik rata-rata semua kota di pulau ini · estimasi CAMS",
+    "nilai": 43.68,
+    "efek": {
+     "redup": 5,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Apr 2024● Sumatera  41,9 ISPU● Kategori  Baikrata-rata semua kota di pulau ini · estimasi CAMS",
+    "harap": "Apr 2024 ● Sumatera  41,9 ISPU ● Kategori  Baik rata-rata semua kota di pulau ini · estimasi CAMS",
+    "nilai": 41.94,
+    "efek": {
+     "redup": 5,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Agu 2023● Papua  25,7 ISPU● Kategori  Baikrata-rata semua kota di pulau ini · estimasi CAMS",
+    "harap": "Agu 2023 ● Papua  25,7 ISPU ● Kategori  Baik rata-rata semua kota di pulau ini · estimasi CAMS",
+    "nilai": 25.72,
+    "efek": {
+     "redup": 5,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jun 2025● Sulawesi  44,3 ISPU● Kategori  Baikrata-rata semua kota di pulau ini · estimasi CAMS",
+    "harap": "Jun 2025 ● Sulawesi  44,3 ISPU ● Kategori  Baik rata-rata semua kota di pulau ini · estimasi CAMS",
+    "nilai": 44.32,
+    "efek": {
+     "redup": 5,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jun 2026● Bali & Nusa Tenggara  34,8 ISPU● Kategori  Baikrata-rata semua kota di pulau ini · estimasi CAMS◆ Indikatif – perlu konfirmasi",
+    "harap": "Jun 2026 ● Bali & Nusa Tenggara  34,8 ISPU ● Kategori  Baik rata-rata semua kota di pulau ini · estimasi CAMS ◆ Indikatif – perlu konfirmasi",
+    "nilai": 34.83,
+    "efek": {
+     "redup": 5,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "waktu-rawan/1": {
+  "kind": "heatmap",
+  "kandidat": 192,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Denpasar · Agu● Rata-rata ISPU  36,6 ISPU● Kategori  Baikklik untuk fokus & detail kota",
+    "harap": "Denpasar · Agu ● Rata-rata ISPU  36,6 ISPU ● Kategori  Baik klik untuk fokus & detail kota",
+    "nilai": 36.59139784946237,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jakarta · Mar● Rata-rata ISPU  84,3 ISPU● Kategori  Sedangklik untuk fokus & detail kota",
+    "harap": "Jakarta · Mar ● Rata-rata ISPU  84,3 ISPU ● Kategori  Sedang klik untuk fokus & detail kota",
+    "nilai": 84.27956989247312,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Palu · Jan● Rata-rata ISPU  33,3 ISPU● Kategori  Baikklik untuk fokus & detail kota",
+    "harap": "Palu · Jan ● Rata-rata ISPU  33,3 ISPU ● Kategori  Baik klik untuk fokus & detail kota",
+    "nilai": 33.333333333333336,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jakarta · Des● Rata-rata ISPU  91,7 ISPU● Kategori  Sedangklik untuk fokus & detail kota",
+    "harap": "Jakarta · Des ● Rata-rata ISPU  91,7 ISPU ● Kategori  Sedang klik untuk fokus & detail kota",
+    "nilai": 91.6774193548387,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jayapura · Agu● Rata-rata ISPU  28,5 ISPU● Kategori  Baik★ 3 bulan puncak kota (tertinggi pada data ini)klik untuk fokus & detail kota",
+    "harap": "Jayapura · Agu ● Rata-rata ISPU  28,5 ISPU ● Kategori  Baik ★ 3 bulan puncak kota (tertinggi pada data ini) klik untuk fokus & detail kota",
+    "nilai": 28.526881720430108,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "waktu-rawan/2": {
+  "kind": "batang",
+  "kandidat": 12,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Mei · musim kemarau● Rata-rata ISPU  49,2 ISPUHari ISPU > 200  1 hari (4%)● Kategori  Baikpersen = porsi dari 23 hari ISPU > 200 · estimasi ",
+    "harap": "Mei · musim kemarau ● Rata-rata ISPU  49,2 ISPU Hari ISPU > 200  1 hari (4%) ● Kategori  Baik persen = porsi dari 23 hari ISPU > 200 · estim",
+    "nilai": 49.168010752688176,
+    "efek": {
+     "redup": 11,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Agu · musim kemarau● Rata-rata ISPU  49,5 ISPUHari ISPU > 200  2 hari (9%)● Kategori  Baikpersen = porsi dari 23 hari ISPU > 200 · estimasi ",
+    "harap": "Agu · musim kemarau ● Rata-rata ISPU  49,5 ISPU Hari ISPU > 200  2 hari (9%) ● Kategori  Baik persen = porsi dari 23 hari ISPU > 200 · estim",
+    "nilai": 49.48454301075269,
+    "efek": {
+     "redup": 11,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jan · musim hujan● Rata-rata ISPU  41,4 ISPUHari ISPU > 200  1 hari (4%)● Kategori  Baikpersen = porsi dari 23 hari ISPU > 200 · estimasi CA",
+    "harap": "Jan · musim hujan ● Rata-rata ISPU  41,4 ISPU Hari ISPU > 200  1 hari (4%) ● Kategori  Baik persen = porsi dari 23 hari ISPU > 200 · estimas",
+    "nilai": 41.40456989247312,
+    "efek": {
+     "redup": 11,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Feb · musim hujan● Rata-rata ISPU  43,3 ISPUHari ISPU > 200  0 hari (0%)● Kategori  Baikpersen = porsi dari 23 hari ISPU > 200 · estimasi CA",
+    "harap": "Feb · musim hujan ● Rata-rata ISPU  43,3 ISPU Hari ISPU > 200  0 hari (0%) ● Kategori  Baik persen = porsi dari 23 hari ISPU > 200 · estimas",
+    "nilai": 43.32279411764706,
+    "efek": {
+     "redup": 11,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Nov · musim hujan● Rata-rata ISPU  53,9 ISPUHari ISPU > 200  3 hari (13%)● Kategori  Sedangpersen = porsi dari 23 hari ISPU > 200 · estimasi",
+    "harap": "Nov · musim hujan ● Rata-rata ISPU  53,9 ISPU Hari ISPU > 200  3 hari (13%) ● Kategori  Sedang persen = porsi dari 23 hari ISPU > 200 · esti",
+    "nilai": 53.90486111111111,
+    "efek": {
+     "redup": 11,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "waktu-rawan/3": {
+  "kind": "garis",
+  "kandidat": 609,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "11 Okt 2026● ISPU Jambi  200 ISPU● Kategori  Tidak SehatPolutan kritis: PM2.5◆ Indikatif – perlu konfirmasi 11 Okt● Rata-rata 2023–2025  48 ",
+    "harap": "11 Okt§32.0§60.0",
+    "nilai": 47.666666666666664,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "22 Apr 2026● ISPU Jambi  40 ISPU● Kategori  BaikPolutan kritis: O3◆ Indikatif – perlu konfirmasi 22 Apr● Rata-rata 2023–2025  44 ISPUrentang",
+    "harap": "22 Apr 2026§● Kategori  Baik§O3",
+    "nilai": 40,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "17 Sep 2026● ISPU Jambi  204 ISPU● Kategori  Sangat Tidak SehatPolutan kritis: O3◆ Indikatif – perlu konfirmasi 17 Sep● Rata-rata 2023–2025 ",
+    "harap": "17 Sep 2026§● Kategori  Sangat Tidak Sehat§O3",
+    "nilai": 204,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "26 Mar 2026● ISPU Jambi  54 ISPU● Kategori  SedangPolutan kritis: PM2.5◆ Indikatif – perlu konfirmasi 26 Mar● Rata-rata 2023–2025  52 ISPUre",
+    "harap": "26 Mar§42.0§58.0",
+    "nilai": 52.333333333333336,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "17 Sep 2026● ISPU Jambi  204 ISPU● Kategori  Sangat Tidak SehatPolutan kritis: O3◆ Indikatif – perlu konfirmasi 17 Sep● Rata-rata 2023–2025 ",
+    "harap": "17 Sep§41.0§57.0",
+    "nilai": 50.333333333333336,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "waktu-rawan/4": {
+  "kind": "kalender",
+  "kandidat": 211,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Manado · Des● Rata-rata ISPU  26,9 ISPU● Kategori  Baikdi bawah kedua ambangrata-rata bulanan 2023–2025",
+    "harap": "Manado · Des ● Rata-rata ISPU  26,9 ISPU ● Kategori  Baik di bawah kedua ambang rata-rata bulanan 2023–2025",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Makassar · Okt● Rata-rata ISPU  57,0 ISPU● Kategori  Sedang★ 3 bulan puncak kota▲ di atas kuartil atas nasionalrata-rata bulanan 2023–2025",
+    "harap": "Makassar · Okt ● Rata-rata ISPU  57,0 ISPU ● Kategori  Sedang ★ 3 bulan puncak kota ▲ di atas kuartil atas nasional rata-rata bulanan 2023–2",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Timika · Jun● Rata-rata ISPU  23,5 ISPU● Kategori  Baikdi bawah kedua ambangrata-rata bulanan 2023–2025",
+    "harap": "Timika · Jun ● Rata-rata ISPU  23,5 ISPU ● Kategori  Baik di bawah kedua ambang rata-rata bulanan 2023–2025",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Jakarta · Mei● Rata-rata ISPU  121,4 ISPU● Kategori  Tidak Sehat★ 3 bulan puncak kota▲ di atas kuartil atas nasionalrata-rata bulanan 2023–2",
+    "harap": "Jakarta · Mei ● Rata-rata ISPU  121,4 ISPU ● Kategori  Tidak Sehat ★ 3 bulan puncak kota ▲ di atas kuartil atas nasional rata-rata bulanan 2",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Manado · Feb● Rata-rata ISPU  28,4 ISPU● Kategori  Baikdi bawah kedua ambangrata-rata bulanan 2023–2025",
+    "harap": "Manado · Feb ● Rata-rata ISPU  28,4 ISPU ● Kategori  Baik di bawah kedua ambang rata-rata bulanan 2023–2025",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "polutan-kritis/1": {
+  "kind": "donut",
+  "kandidat": 2,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "PM2.5● Parameter kritis pada  75,1% hariestimasi CAMS",
+    "harap": "PM2.5 ● Parameter kritis pada  75,1% hari estimasi CAMS",
+    "nilai": 75.05357142857143,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 1
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "O3● Parameter kritis pada  24,2% hariestimasi CAMS · porsi O3 belum terkonfirmasi stasiun",
+    "harap": "O3 ● Parameter kritis pada  24,2% hari estimasi CAMS · porsi O3 belum terkonfirmasi stasiun",
+    "nilai": 24.205357142857142,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 1
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "polutan-kritis/2": {
+  "kind": "batang",
+  "kandidat": 13,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Kalimantan● O3 sebagai parameter kritis  17,9%750 dari 4.200 hari · estimasi CAMS",
+    "harap": "Kalimantan ● O3 sebagai parameter kritis  17,9% 750 dari 4.200 hari · estimasi CAMS",
+    "nilai": 17.857142857142858,
+    "efek": {
+     "redup": 35,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Bali & Nusa Tenggara● PM2.5 sebagai parameter kritis  65,9%922 dari 1.400 hari · estimasi CAMS",
+    "harap": "Bali & Nusa Tenggara ● PM2.5 sebagai parameter kritis  65,9% 922 dari 1.400 hari · estimasi CAMS",
+    "nilai": 65.85714285714286,
+    "efek": {
+     "redup": 35,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Papua● O3 sebagai parameter kritis  23,9%1.003 dari 4.200 hari · estimasi CAMS",
+    "harap": "Papua ● O3 sebagai parameter kritis  23,9% 1.003 dari 4.200 hari · estimasi CAMS",
+    "nilai": 23.88095238095238,
+    "efek": {
+     "redup": 35,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sumatera● O3 sebagai parameter kritis  21,0%883 dari 4.200 hari · estimasi CAMS",
+    "harap": "Sumatera ● O3 sebagai parameter kritis  21,0% 883 dari 4.200 hari · estimasi CAMS",
+    "nilai": 21.023809523809526,
+    "efek": {
+     "redup": 35,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jawa● PM2.5 sebagai parameter kritis  77,4%3.249 dari 4.200 hari · estimasi CAMS",
+    "harap": "Jawa ● PM2.5 sebagai parameter kritis  77,4% 3.249 dari 4.200 hari · estimasi CAMS",
+    "nilai": 77.35714285714286,
+    "efek": {
+     "redup": 35,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "polutan-kritis/3": {
+  "kind": "heatmap",
+  "kandidat": 36,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "O3 – PM10● Korelasi Spearman (ρ)  0,46median di dalam kota",
+    "harap": "O3 – PM10 ● Korelasi Spearman (ρ)  0,46 median di dalam kota",
+    "nilai": 0.45847719279530574,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "PM10 – O3● Korelasi Spearman (ρ)  0,46median di dalam kota",
+    "harap": "PM10 – O3 ● Korelasi Spearman (ρ)  0,46 median di dalam kota",
+    "nilai": 0.45847719279530574,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "PM10 – PM2.5● Korelasi Spearman (ρ)  0,92median di dalam kota",
+    "harap": "PM10 – PM2.5 ● Korelasi Spearman (ρ)  0,92 median di dalam kota",
+    "nilai": 0.9159035425328845,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "PM10 – PM10● Korelasi Spearman (ρ)  1,00median di dalam kotapolutan yang sama (selalu 1)",
+    "harap": "PM10 – PM10 ● Korelasi Spearman (ρ)  1,00 median di dalam kota polutan yang sama (selalu 1)",
+    "nilai": 1,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "SO2 – PM2.5● Korelasi Spearman (ρ)  0,50median di dalam kota",
+    "harap": "SO2 – PM2.5 ● Korelasi Spearman (ρ)  0,50 median di dalam kota",
+    "nilai": 0.4982836331527749,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 1,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "polutan-kritis/4": {
+  "kind": "batang",
+  "kandidat": 6,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Bali & Nusa Tenggara● Kemarau ÷ hujan  1,02×Ukuran efek (r)  0,193 bulan tertinggi  Feb, Mar, Novrata-rata kemarau 2% lebih tinggiefek tidak",
+    "harap": "Bali & Nusa Tenggara ● Kemarau ÷ hujan  1,02× Ukuran efek (r)  0,19 3 bulan tertinggi  Feb, Mar, Nov rata-rata kemarau 2% lebih tinggi efek ",
+    "nilai": 1.0187,
+    "efek": {
+     "redup": 5,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Papua● Kemarau ÷ hujan  0,90×Ukuran efek (r)  -0,133 bulan tertinggi  Feb, Nov, Desrata-rata kemarau 10% lebih rendahefek tidak konsisten",
+    "harap": "Papua ● Kemarau ÷ hujan  0,90× Ukuran efek (r)  -0,13 3 bulan tertinggi  Feb, Nov, Des rata-rata kemarau 10% lebih rendah efek tidak konsist",
+    "nilai": 0.8985,
+    "efek": {
+     "redup": 5,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sulawesi● Kemarau ÷ hujan  1,12×Ukuran efek (r)  0,253 bulan tertinggi  Sep, Okt, Novrata-rata kemarau 12% lebih tinggi✔ efek konsisten (den",
+    "harap": "Sulawesi ● Kemarau ÷ hujan  1,12× Ukuran efek (r)  0,25 3 bulan tertinggi  Sep, Okt, Nov rata-rata kemarau 12% lebih tinggi ✔ efek konsisten",
+    "nilai": 1.1222,
+    "efek": {
+     "redup": 5,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Kalimantan● Kemarau ÷ hujan  1,18×Ukuran efek (r)  0,223 bulan tertinggi  Sep, Okt, Novrata-rata kemarau 18% lebih tinggi✔ efek konsisten (d",
+    "harap": "Kalimantan ● Kemarau ÷ hujan  1,18× Ukuran efek (r)  0,22 3 bulan tertinggi  Sep, Okt, Nov rata-rata kemarau 18% lebih tinggi ✔ efek konsist",
+    "nilai": 1.1849,
+    "efek": {
+     "redup": 5,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jawa● Kemarau ÷ hujan  1,06×Ukuran efek (r)  0,103 bulan tertinggi  Okt, Nov, Desrata-rata kemarau 6% lebih tinggiefek tidak konsisten",
+    "harap": "Jawa ● Kemarau ÷ hujan  1,06× Ukuran efek (r)  0,10 3 bulan tertinggi  Okt, Nov, Des rata-rata kemarau 6% lebih tinggi efek tidak konsisten",
+    "nilai": 1.0571,
+    "efek": {
+     "redup": 5,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "wilayah-prioritas/1": {
+  "kind": "batang",
+  "kandidat": 16,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Surabaya (Jawa)● Rasio thd median nasional  1,58×Rata-rata ISPU  80,0 ISPUPeringkat  3 dari 16 · rata-rata ISPU● Kategori  Sedang58% di atas",
+    "harap": "Surabaya (Jawa) ● Rasio thd median nasional  1,58× Rata-rata ISPU  80,0 ISPU Peringkat  3 dari 16 · rata-rata ISPU ● Kategori  Sedang 58% di",
+    "nilai": 1.580381148423471,
+    "efek": {
+     "redup": 15,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jayapura (Papua)● Rasio thd median nasional  0,49×Rata-rata ISPU  24,9 ISPUPeringkat  15 dari 16 · rata-rata ISPU● Kategori  Baik51% di bawa",
+    "harap": "Jayapura (Papua) ● Rasio thd median nasional  0,49× Rata-rata ISPU  24,9 ISPU Peringkat  15 dari 16 · rata-rata ISPU ● Kategori  Baik 51% di",
+    "nilai": 0.49288137066457,
+    "efek": {
+     "redup": 15,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Makassar (Sulawesi)● Rasio thd median nasional  1,02×Rata-rata ISPU  51,8 ISPUPeringkat  7 dari 16 · rata-rata ISPU● Kategori  Sedang2% di a",
+    "harap": "Makassar (Sulawesi) ● Rasio thd median nasional  1,02× Rata-rata ISPU  51,8 ISPU Peringkat  7 dari 16 · rata-rata ISPU ● Kategori  Sedang 2%",
+    "nilai": 1.0232967936041975,
+    "efek": {
+     "redup": 15,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Palembang (Sumatera)● Rasio thd median nasional  1,03×Rata-rata ISPU  52,2 ISPUPeringkat  6 dari 16 · rata-rata ISPU● Kategori  Sedang3% di ",
+    "harap": "Palembang (Sumatera) ● Rasio thd median nasional  1,03× Rata-rata ISPU  52,2 ISPU Peringkat  6 dari 16 · rata-rata ISPU ● Kategori  Sedang 3",
+    "nilai": 1.0315937946334206,
+    "efek": {
+     "redup": 15,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Manado (Sulawesi)● Rasio thd median nasional  0,69×Rata-rata ISPU  34,9 ISPUPeringkat  13 dari 16 · rata-rata ISPU● Kategori  Baik31% di baw",
+    "harap": "Manado (Sulawesi) ● Rasio thd median nasional  0,69× Rata-rata ISPU  34,9 ISPU Peringkat  13 dari 16 · rata-rata ISPU ● Kategori  Baik 31% d",
+    "nilai": 0.6888486330690804,
+    "efek": {
+     "redup": 15,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/1": {
+  "kind": "peta",
+  "kandidat": 16,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Palembang● Rata-rata ISPU  52,2 ISPU↑ 1,03× median nasionalHari tidak sehat  4,4%Peringkat  6 dari 16 · rata-rata ISPU● Kategori  SedangSuma",
+    "harap": "Palembang ● Rata-rata ISPU  52,2 ISPU ↑ 1,03× median nasional Hari tidak sehat  4,4% Peringkat  6 dari 16 · rata-rata ISPU ● Kategori  Sedan",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Sorong● Rata-rata ISPU  22,9 ISPU↓ 0,45× median nasionalHari tidak sehat  0,4%Peringkat  16 dari 16 · rata-rata ISPU● Kategori  BaikPapua Ba",
+    "harap": "Sorong ● Rata-rata ISPU  22,9 ISPU ↓ 0,45× median nasional Hari tidak sehat  0,4% Peringkat  16 dari 16 · rata-rata ISPU ● Kategori  Baik Pa",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Manado● Rata-rata ISPU  34,9 ISPU↓ 0,69× median nasionalHari tidak sehat  0,4%Peringkat  13 dari 16 · rata-rata ISPU● Kategori  BaikSulawesi",
+    "harap": "Manado ● Rata-rata ISPU  34,9 ISPU ↓ 0,69× median nasional Hari tidak sehat  0,4% Peringkat  13 dari 16 · rata-rata ISPU ● Kategori  Baik Su",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Jayapura● Rata-rata ISPU  24,9 ISPU↓ 0,49× median nasionalHari tidak sehat  0,0%Peringkat  15 dari 16 · rata-rata ISPU● Kategori  BaikPapua ",
+    "harap": "Jayapura ● Rata-rata ISPU  24,9 ISPU ↓ 0,49× median nasional Hari tidak sehat  0,0% Peringkat  15 dari 16 · rata-rata ISPU ● Kategori  Baik ",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Makassar● Rata-rata ISPU  51,8 ISPU↑ 1,02× median nasionalHari tidak sehat  0,8%Peringkat  7 dari 16 · rata-rata ISPU● Kategori  SedangSulaw",
+    "harap": "Makassar ● Rata-rata ISPU  51,8 ISPU ↑ 1,02× median nasional Hari tidak sehat  0,8% Peringkat  7 dari 16 · rata-rata ISPU ● Kategori  Sedang",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/2": {
+  "kind": "garis",
+  "kandidat": 68,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Feb 2023● Estimasi CAMS  63,2 ISPU● Kategori  Sedang Feb 2023● Stasiun DLH  47,5 ISPU● Kategori  Baik",
+    "harap": "Feb 2023 ● Stasiun DLH  47,5 ISPU ● Kategori  Baik",
+    "nilai": 47.525,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Agu 2024● Estimasi CAMS  114,2 ISPU● Kategori  Tidak Sehat Agu 2024● Stasiun DLH  89,7 ISPU● Kategori  Sedang",
+    "harap": "Agu 2024 ● Estimasi CAMS  114,2 ISPU ● Kategori  Tidak Sehat",
+    "nilai": 114.16129032258064,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Mei 2024● Estimasi CAMS  124,2 ISPU● Kategori  Tidak Sehat Mei 2024● Stasiun DLH  87,8 ISPU● Kategori  Sedang",
+    "harap": "Mei 2024 ● Stasiun DLH  87,8 ISPU ● Kategori  Sedang",
+    "nilai": 87.78709677419356,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jul 2024● Estimasi CAMS  111,2 ISPU● Kategori  Tidak Sehat Jul 2024● Stasiun DLH  85,2 ISPU● Kategori  Sedang",
+    "harap": "Jul 2024 ● Stasiun DLH  85,2 ISPU ● Kategori  Sedang",
+    "nilai": 85.21290322580644,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sep 2025● Estimasi CAMS  107,4 ISPU● Kategori  Tidak Sehat Sep 2025● Stasiun DLH  80,7 ISPU● Kategori  Sedang",
+    "harap": "Sep 2025 ● Stasiun DLH  80,7 ISPU ● Kategori  Sedang",
+    "nilai": 80.66666666666667,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/3": {
+  "kind": "peta",
+  "kandidat": 16,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Bandung● Rata-rata ISPU  101,5 ISPU● Kategori  Tidak SehatJawa Barat · Jawasebaran visual 16 titik, bukan interpolasi",
+    "harap": "Bandung ● Rata-rata ISPU  101,5 ISPU ● Kategori  Tidak Sehat Jawa Barat · Jawa sebaran visual 16 titik, bukan interpolasi",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Jambi● Rata-rata ISPU  51,1 ISPU● Kategori  SedangJambi · Sumaterasebaran visual 16 titik, bukan interpolasi",
+    "harap": "Jambi ● Rata-rata ISPU  51,1 ISPU ● Kategori  Sedang Jambi · Sumatera sebaran visual 16 titik, bukan interpolasi",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Sorong● Rata-rata ISPU  22,9 ISPU● Kategori  BaikPapua Barat Daya · Papuasebaran visual 16 titik, bukan interpolasi",
+    "harap": "Sorong ● Rata-rata ISPU  22,9 ISPU ● Kategori  Baik Papua Barat Daya · Papua sebaran visual 16 titik, bukan interpolasi",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Palangka Raya● Rata-rata ISPU  65,1 ISPU● Kategori  SedangKalimantan Tengah · Kalimantansebaran visual 16 titik, bukan interpolasi",
+    "harap": "Palangka Raya ● Rata-rata ISPU  65,1 ISPU ● Kategori  Sedang Kalimantan Tengah · Kalimantan sebaran visual 16 titik, bukan interpolasi",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Denpasar● Rata-rata ISPU  36,7 ISPU● Kategori  BaikBali · Bali & Nusa Tenggarasebaran visual 16 titik, bukan interpolasi",
+    "harap": "Denpasar ● Rata-rata ISPU  36,7 ISPU ● Kategori  Baik Bali · Bali & Nusa Tenggara sebaran visual 16 titik, bukan interpolasi",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/4": {
+  "kind": "garis",
+  "kandidat": 68,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Des 2024● Estimasi CAMS  72,1 ISPU● Kategori  Sedang Des 2024● Stasiun DLH  56,5 ISPU● Kategori  Sedang",
+    "harap": "Des 2024 ● Stasiun DLH  56,5 ISPU ● Kategori  Sedang",
+    "nilai": 56.483870967741936,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Feb 2025● Estimasi CAMS  84,1 ISPU● Kategori  Sedang Feb 2025● Stasiun DLH  57,9 ISPU● Kategori  Sedang",
+    "harap": "Feb 2025 ● Stasiun DLH  57,9 ISPU ● Kategori  Sedang",
+    "nilai": 57.87976190476191,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jan 2025● Estimasi CAMS  75,6 ISPU● Kategori  Sedang Jan 2025● Stasiun DLH  48,1 ISPU● Kategori  Baik",
+    "harap": "Jan 2025 ● Estimasi CAMS  75,6 ISPU ● Kategori  Sedang",
+    "nilai": 75.61290322580645,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sep 2025● Estimasi CAMS  107,4 ISPU● Kategori  Tidak Sehat Sep 2025● Stasiun DLH  80,7 ISPU● Kategori  Sedang",
+    "harap": "Sep 2025 ● Estimasi CAMS  107,4 ISPU ● Kategori  Tidak Sehat",
+    "nilai": 107.36666666666666,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jun 2024● Estimasi CAMS  103,5 ISPU● Kategori  Tidak Sehat Jun 2024● Stasiun DLH  85,6 ISPU● Kategori  Sedang",
+    "harap": "Jun 2024 ● Stasiun DLH  85,6 ISPU ● Kategori  Sedang",
+    "nilai": 85.57333333333332,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/5": {
+  "kind": "peta",
+  "kandidat": 16,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Pontianak● Rata-rata ISPU  50,2 ISPU↓ 0,99× median nasionalHari tidak sehat  6,4%Peringkat  9 dari 16 · rata-rata ISPU● Kategori  SedangKali",
+    "harap": "Pontianak ● Rata-rata ISPU  50,2 ISPU ↓ 0,99× median nasional Hari tidak sehat  6,4% Peringkat  9 dari 16 · rata-rata ISPU ● Kategori  Sedan",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Jakarta● Rata-rata ISPU  100,0 ISPU↑ 1,97× median nasionalHari tidak sehat  44,8%Peringkat  2 dari 16 · rata-rata ISPU● Kategori  SedangDKI ",
+    "harap": "Jakarta ● Rata-rata ISPU  100,0 ISPU ↑ 1,97× median nasional Hari tidak sehat  44,8% Peringkat  2 dari 16 · rata-rata ISPU ● Kategori  Sedan",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Timika● Rata-rata ISPU  33,9 ISPU↓ 0,67× median nasionalHari tidak sehat  1,2%Peringkat  14 dari 16 · rata-rata ISPU● Kategori  BaikPapua Te",
+    "harap": "Timika ● Rata-rata ISPU  33,9 ISPU ↓ 0,67× median nasional Hari tidak sehat  1,2% Peringkat  14 dari 16 · rata-rata ISPU ● Kategori  Baik Pa",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Manado● Rata-rata ISPU  34,9 ISPU↓ 0,69× median nasionalHari tidak sehat  0,4%Peringkat  13 dari 16 · rata-rata ISPU● Kategori  BaikSulawesi",
+    "harap": "Manado ● Rata-rata ISPU  34,9 ISPU ↓ 0,69× median nasional Hari tidak sehat  0,4% Peringkat  13 dari 16 · rata-rata ISPU ● Kategori  Baik Su",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Bandung● Rata-rata ISPU  101,5 ISPU↑ 2,01× median nasionalHari tidak sehat  46,9%Peringkat  1 dari 16 · rata-rata ISPU● Kategori  Tidak Seha",
+    "harap": "Bandung ● Rata-rata ISPU  101,5 ISPU ↑ 2,01× median nasional Hari tidak sehat  46,9% Peringkat  1 dari 16 · rata-rata ISPU ● Kategori  Tidak",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/6": {
+  "kind": "garis",
+  "kandidat": 68,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Sep 2024● Estimasi CAMS  112,1 ISPU● Kategori  Tidak Sehat Sep 2024● Stasiun DLH  78,8 ISPU● Kategori  Sedang",
+    "harap": "Sep 2024 ● Estimasi CAMS  112,1 ISPU ● Kategori  Tidak Sehat",
+    "nilai": 112.06666666666666,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Mei 2025● Estimasi CAMS  113,4 ISPU● Kategori  Tidak Sehat Mei 2025● Stasiun DLH  83,5 ISPU● Kategori  Sedang",
+    "harap": "Mei 2025 ● Stasiun DLH  83,5 ISPU ● Kategori  Sedang",
+    "nilai": 83.53870967741935,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jan 2023● Estimasi CAMS  70,5 ISPU● Kategori  Sedang Jan 2023● Stasiun DLH  59,1 ISPU● Kategori  Sedang",
+    "harap": "Jan 2023 ● Stasiun DLH  59,1 ISPU ● Kategori  Sedang",
+    "nilai": 59.08709677419355,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Jan 2023● Estimasi CAMS  70,5 ISPU● Kategori  Sedang Jan 2023● Stasiun DLH  59,1 ISPU● Kategori  Sedang",
+    "harap": "Jan 2023 ● Estimasi CAMS  70,5 ISPU ● Kategori  Sedang",
+    "nilai": 70.54838709677419,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "Mei 2023● Estimasi CAMS  126,7 ISPU● Kategori  Tidak Sehat Mei 2023● Stasiun DLH  81,8 ISPU● Kategori  Sedang",
+    "harap": "Mei 2023 ● Estimasi CAMS  126,7 ISPU ● Kategori  Tidak Sehat",
+    "nilai": 126.6774193548387,
+    "efek": {
+     "redup": 0,
+     "titik": 2,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/7": {
+  "kind": "peta",
+  "kandidat": 16,
+  "cek": [
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Banjarmasin● Rata-rata ISPU  44,2 ISPU↓ 0,87× median nasionalHari tidak sehat  2,1%Peringkat  10 dari 16 · rata-rata ISPU● Kategori  BaikKal",
+    "harap": "Banjarmasin ● Rata-rata ISPU  44,2 ISPU ↓ 0,87× median nasional Hari tidak sehat  2,1% Peringkat  10 dari 16 · rata-rata ISPU ● Kategori  Ba",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Denpasar● Rata-rata ISPU  36,7 ISPU↓ 0,72× median nasionalHari tidak sehat  0,0%Peringkat  12 dari 16 · rata-rata ISPU● Kategori  BaikBali ·",
+    "harap": "Denpasar ● Rata-rata ISPU  36,7 ISPU ↓ 0,72× median nasional Hari tidak sehat  0,0% Peringkat  12 dari 16 · rata-rata ISPU ● Kategori  Baik ",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Palu● Rata-rata ISPU  39,4 ISPU↓ 0,78× median nasionalHari tidak sehat  0,1%Peringkat  11 dari 16 · rata-rata ISPU● Kategori  BaikSulawesi T",
+    "harap": "Palu ● Rata-rata ISPU  39,4 ISPU ↓ 0,78× median nasional Hari tidak sehat  0,1% Peringkat  11 dari 16 · rata-rata ISPU ● Kategori  Baik Sula",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Timika● Rata-rata ISPU  33,9 ISPU↓ 0,67× median nasionalHari tidak sehat  1,2%Peringkat  14 dari 16 · rata-rata ISPU● Kategori  BaikPapua Te",
+    "harap": "Timika ● Rata-rata ISPU  33,9 ISPU ↓ 0,67× median nasional Hari tidak sehat  1,2% Peringkat  14 dari 16 · rata-rata ISPU ● Kategori  Baik Pa",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": null,
+    "tampil": "Pekanbaru● Rata-rata ISPU  55,0 ISPU↑ 1,09× median nasionalHari tidak sehat  3,4%Peringkat  5 dari 16 · rata-rata ISPU● Kategori  SedangRiau",
+    "harap": "Pekanbaru ● Rata-rata ISPU  55,0 ISPU ↑ 1,09× median nasional Hari tidak sehat  3,4% Peringkat  5 dari 16 · rata-rata ISPU ● Kategori  Sedan",
+    "nilai": null,
+    "efek": {
+     "redup": 0,
+     "titik": 0,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ },
+ "lokasi-validasi/8": {
+  "kind": "titik",
+  "kandidat": 1033,
+  "cek": [
+   {
+    "teks_ok": false,
+    "angka_ok": true,
+    "tampil": "20 Jul 2025● Stasiun DLH  92 ISPU● Estimasi CAMS  130 ISPUCAMS +38 poin dari stasiun",
+    "harap": "25 Jul 2023§+38",
+    "nilai": 130,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": false,
+    "angka_ok": false,
+    "tampil": "18 Agu 2025● Stasiun DLH  74 ISPU● Estimasi CAMS  73 ISPUCAMS −1 poin dari stasiun",
+    "harap": "28 Mar 2023§+3",
+    "nilai": 76,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": false,
+    "angka_ok": false,
+    "tampil": "8 Sep 2025● Stasiun DLH  95 ISPU● Estimasi CAMS  94 ISPUCAMS +0 poin dari stasiun",
+    "harap": "28 Okt 2023§+3",
+    "nilai": 96,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": false,
+    "angka_ok": true,
+    "tampil": "23 Sep 2025● Stasiun DLH  56 ISPU● Estimasi CAMS  127 ISPUCAMS +72 poin dari stasiun",
+    "harap": "13 Apr 2024§+69",
+    "nilai": 127,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   },
+   {
+    "teks_ok": true,
+    "angka_ok": true,
+    "tampil": "25 Jul 2025● Stasiun DLH  102 ISPU● Estimasi CAMS  109 ISPUCAMS +7 poin dari stasiun",
+    "harap": "25 Jul 2025§+7",
+    "nilai": 109,
+    "efek": {
+     "redup": 0,
+     "titik": 1,
+     "sel": 0,
+     "tonjol": 0
+    },
+    "gaya": {
+     "latar": "rgb(11, 19, 43)",
+     "sudut": "round/14px",
+     "bayangan": "drop-shadow(rgba(11, 19, 43, 0.45) 0px 12px 28px)"
+    }
+   }
+  ],
+  "sisa_setelah_keluar": 0
+ }
+}

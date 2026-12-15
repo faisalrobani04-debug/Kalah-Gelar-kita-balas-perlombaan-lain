@@ -1,0 +1,36 @@
+{
+  "pernyataan": "Semua angka dihitung oleh kode dari data; keluaran AI diperiksa dan disetujui tim.",
+  "catatan_tim": "Lengkapi tabel ini jika tim juga memakai tools AI lain (misalnya untuk desain, terjemahan, atau penyusunan video).",
+  "baris": [
+    {
+      "tools": "Claude (Anthropic) melalui Claude Code",
+      "tujuan": "Brainstorming kerangka masalah, tujuan, dan pertanyaan analisis",
+      "bagian": "Tahap 1 — notebooks/01_business_understanding.ipynb"
+    },
+    {
+      "tools": "Claude (Anthropic) melalui Claude Code",
+      "tujuan": "Penulisan dan debugging kode pemeriksaan kualitas data serta preprocessing",
+      "bagian": "src/load_data.py, src/preprocessing.py, notebooks/02–03"
+    },
+    {
+      "tools": "Claude (Anthropic) melalui Claude Code",
+      "tujuan": "Pembuatan visualisasi Plotly dan uji statistik",
+      "bagian": "src/plots.py, notebooks/04_eda.ipynb"
+    },
+    {
+      "tools": "Claude (Anthropic) melalui Claude Code",
+      "tujuan": "Penyusunan draf insight, rekomendasi, dan aturan status keyakinan (angka diisi otomatis oleh kode)",
+      "bagian": "src/analysis.py, notebooks/05_insights.ipynb, data/processed/insights.json"
+    },
+    {
+      "tools": "Claude (Anthropic) melalui Claude Code",
+      "tujuan": "Pembuatan dan debugging dashboard Streamlit",
+      "bagian": "app/"
+    },
+    {
+      "tools": "Claude (Anthropic) melalui Claude Code",
+      "tujuan": "Perbaikan bahasa dan penyuntingan teks",
+      "bagian": "Teks dashboard, notebook, dan README"
+    }
+  ]
+}

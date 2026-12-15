@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<!-- Peta Beranda dengan elemen kaca mengambang. Dirender oleh components/floating_map.py lewat st.iframe (srcdoc).
+     Data (16 kota, ringkasan, menu, fokus) disisipkan Python menggantikan penanda __DATA__ dan dihitung dari
+     data/processed/ sesuai filter sidebar; tidak ada angka yang diketik di berkas ini.
+     CATATAN:
+     - Komponen HTML ini TIDAK bisa mengubah filter sidebar atau membuka dialog Streamlit (komunikasi satu arah).
+       Dialog "Detail Kota" dibuka dari pencarian bar atas, daftar kota kartu Pulau, dan ranking "Wilayah paling berisiko".
+     - Menu ikon melengkapi menu halaman di sidebar. Sandbox iframe Streamlit tidak mengizinkan navigasi jendela atas
+       (<a target="_top"> diblokir), jadi ikon mengklik tautan halaman yang sama di sidebar (dokumen induk, origin sama)
+       → pindah halaman di dalam app tanpa memuat ulang; filter sidebar tetap. -->
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,400,0,0&display=block">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<style>
+  :root { --navy: #0B132B; --aksen: #D97706; --aksen-teks: #B45309; --krem: #F4D6B0;
+          --kaca: rgba(11, 19, 43, .55); --garis-kaca: rgba(255, 255, 255, .12); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--navy); color: #FFFFFF;
+               font-family: Inter, system-ui, sans-serif; }
+  #peta { position: absolute; inset: 0; background: var(--navy); font-family: Inter, system-ui, sans-serif; }
+  .leaflet-tile-pane { filter: brightness(.75); }   /* citra satelit sedikit digelapkan */
+  .ms { font-family: "Material Symbols Rounded"; font-size: 20px; line-height: 1; font-weight: normal; font-style: normal;
+        letter-spacing: normal; text-transform: none; white-space: nowrap; font-feature-settings: "liga";
+        -webkit-font-smoothing: antialiased; display: inline-block; }
+
+  /* Elemen kaca mengambang */
+  .kaca { position: absolute; z-index: 500; background: var(--kaca); -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px); border: 1px solid var(--garis-kaca); box-shadow: 0 10px 28px rgba(0, 0, 0, .28);
+          color: #FFFFFF; animation: muncul .45s ease-out both; }
+  @keyframes muncul { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  button { font-family: inherit; }
+
+  /* 1. Menu ikon vertikal (kiri) */
+  .menu { top: 12px; left: 12px; width: 48px; padding: 5px; border-radius: 999px; display: flex; flex-direction: column;
+          align-items: center; gap: 4px; }
+  .menu button { position: relative; width: 36px; height: 36px; border: 0; border-radius: 999px; background: transparent;
+                 color: #DCE3EE; cursor: pointer; display: grid; place-items: center;
+                 transition: transform .15s ease, background .15s ease; }
+  .menu button:hover { background: rgba(255, 255, 255, .14); transform: translateY(-1px); }
+  .menu button.aktif { background: var(--aksen); color: var(--navy); }
+  .menu button:focus-visible { outline: 2px solid var(--krem); outline-offset: 1px; }
+  .menu button::after { content: attr(data-judul); position: absolute; left: 46px; top: 50%; transform: translateY(-50%);
+                        white-space: nowrap; background: var(--navy); color: #FFFFFF; padding: 4px 9px; border-radius: 8px;
+                        font-size: 12px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .15s ease;
+                        box-shadow: 0 6px 16px rgba(0, 0, 0, .3); }
+  .menu button:hover::after, .menu button:focus-visible::after { opacity: 1; }
+
+  /* 4. Kartu ringkasan (kiri atas, di kanan menu) */
+  .ringkas { top: 12px; left: 72px; max-width: 220px; padding: 10px 14px; border-radius: 18px; animation-delay: .05s; }
+  .ringkas .alis { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #C9D2E0; font-weight: 700; }
+  .ringkas .nama { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 15px; margin: 2px 0 6px; }
+  .ringkas .angka { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 22px; line-height: 1; }
+  .ringkas .angka small { font-family: Inter, sans-serif; font-size: 11px; font-weight: 600; color: #DCE3EE; margin-left: 4px; }
+  .ringkas .baris { font-size: 12px; color: #DCE3EE; margin-top: 4px; }
+  .ringkas .baris b { color: #FFFFFF; }
+  .ringkas { transition: opacity .2s ease; }
+  /* animation (fill-mode both) menimpa opacity → animasi dimatikan saat popup terbuka */
+  body.ada-popup .ringkas { animation: none; opacity: 0; visibility: hidden; pointer-events: none; }
+
+  /* 6. Reset zoom (kanan atas) */
+  .reset { top: 12px; right: 12px; border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 600;
+           cursor: pointer; display: inline-flex; align-items: center; gap: 4px; animation-delay: .1s;
+           transition: transform .15s ease, background .15s ease; }
+  .reset:hover { transform: translateY(-1px); background: rgba(11, 19, 43, .75); }
+  .reset:focus-visible, .layer button:focus-visible { outline: 2px solid var(--krem); outline-offset: 2px; }
+
+  /* 3. Pil layer vertikal (kanan) */
+  .layer { top: 56px; right: 12px; padding: 5px; border-radius: 22px; display: flex; flex-direction: column; gap: 4px;
+           animation-delay: .15s; }
+  .layer button { border: 0; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; color: #DCE3EE;
+                  background: transparent; cursor: pointer; text-align: left; white-space: nowrap;
+                  transition: transform .15s ease, background .15s ease; }
+  .layer button:hover { background: rgba(255, 255, 255, .14); transform: translateY(-1px); }
+  .layer button.aktif { background: var(--aksen); color: var(--navy); }
+
+  /* 5. Legenda (kiri bawah, di atas skala jarak) */
+  .legenda { left: 12px; bottom: 34px; padding: 5px 6px; border-radius: 999px; display: flex; gap: 4px; flex-wrap: wrap;
+             align-items: center; max-width: calc(100% - 180px); animation-delay: .2s; }
+  .legenda span { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; padding: 2px 8px; border-radius: 999px;
+                  background: rgba(255, 255, 255, .06); color: #E6EAF2; white-space: nowrap; }
+  .legenda i { width: 9px; height: 9px; border-radius: 50%; box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .6); }
+  .legenda .gradasi { width: 90px; height: 8px; border-radius: 999px; background: linear-gradient(90deg, #F4D6B0, #B45309); }
+
+  /* 2. Label kota (tooltip permanen Leaflet bergaya pil) */
+  .leaflet-tooltip.lbl { background: rgba(11, 19, 43, .78); border: 1px solid rgba(255, 255, 255, .14); color: #FFFFFF;
+                         border-radius: 999px; padding: 2px 9px; font: 600 11px Inter, sans-serif; box-shadow: none;
+                         white-space: nowrap; transition: opacity .2s ease; }
+  .leaflet-tooltip.lbl::before { display: none; }
+  .leaflet-tooltip.lbl i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px;
+                           box-shadow: 0 0 0 1px rgba(255, 255, 255, .6); }
+  .leaflet-tooltip.lbl.tercemar { background: var(--aksen-teks); border-color: #F2C894; }
+  .leaflet-tooltip.lbl.redup { opacity: .4; }
+
+  /* 7. Popup kaca */
+  .leaflet-popup.kaca-pop .leaflet-popup-content-wrapper { background: rgba(11, 19, 43, .85); color: #FFFFFF;
+      -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid var(--garis-kaca); border-radius: 18px;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, .35); }
+  .leaflet-popup.kaca-pop .leaflet-popup-tip { background: rgba(11, 19, 43, .85); }
+  .leaflet-popup.kaca-pop .leaflet-popup-content { margin: 12px 14px; font-family: Inter, sans-serif; }
+  .leaflet-container a.leaflet-popup-close-button { color: #DCE3EE; }
+  .pop h4 { margin: 0; font: 800 15px "Plus Jakarta Sans", Inter, sans-serif; }
+  .pop .sub { font-size: 12px; color: #C9D2E0; margin: 1px 0 8px; }
+  .pop .ispu { display: flex; align-items: center; gap: 8px; font: 800 22px "Plus Jakarta Sans", Inter, sans-serif; }
+  .pop .ispu small { font: 600 11px Inter, sans-serif; color: #C9D2E0; }
+  .pop .badge { font: 700 11px Inter, sans-serif; padding: 2px 9px; border-radius: 999px; }
+  .pop dl { margin: 8px 0 0; display: grid; grid-template-columns: auto auto; gap: 3px 12px; font-size: 12px; }
+  .pop dt { color: #C9D2E0; } .pop dd { margin: 0; font-weight: 600; text-align: right; }
+
+  .leaflet-control-attribution { background: rgba(11, 19, 43, .55) !important; color: #C9D2E0 !important; font-size: 9px; }
+  .leaflet-control-attribution a { color: #F4D6B0 !important; }
+  .leaflet-control-scale { margin: 0 0 8px 12px !important; }
+  .leaflet-control-scale-line { background: rgba(11, 19, 43, .55); color: #FFFFFF; border-color: #FFFFFF; font-size: 10px; }
+  .leaflet-bar a { background: rgba(11, 19, 43, .7); color: #FFFFFF; border-color: rgba(255, 255, 255, .14); }
+  .leaflet-bar a:hover { background: rgba(11, 19, 43, .9); color: #FFFFFF; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .kaca { animation: none; } .menu button, .layer button, .reset, .leaflet-tooltip.lbl { transition: none; }
+  }
+
+  /* Layar sempit (< 768 px di halaman induk; iframe 420 px): peta 340 px, menu ikon & pil layer menjadi baris
+     horizontal di bawah peta; ringkasan & legenda mengecil. */
+  body.sempit #peta { bottom: auto; height: 340px; }
+  body.sempit .menu { top: 346px; left: 8px; width: auto; flex-direction: row; padding: 3px; }
+  body.sempit .menu button { width: 32px; height: 32px; }
+  body.sempit .menu button::after { left: 50%; top: auto; bottom: 38px; transform: translateX(-50%); }
+  body.sempit .layer { top: 384px; left: 8px; right: auto; flex-direction: row; padding: 3px; border-radius: 999px; }
+  body.sempit .layer button { padding: 5px 10px; font-size: 11px; }
+  body.sempit .ringkas { left: 10px; top: 10px; max-width: 165px; padding: 7px 10px; border-radius: 14px; }
+  body.sempit .ringkas .nama { font-size: 13px; margin-bottom: 3px; } body.sempit .ringkas .angka { font-size: 17px; }
+  body.sempit .ringkas .baris { font-size: 11px; }
+  body.sempit .legenda { top: 296px; bottom: auto; left: 10px; max-width: calc(100% - 20px); padding: 3px 4px; }
+  body.sempit .legenda span { font-size: 10px; padding: 1px 6px; }
+  body.sempit .reset { top: 10px; right: 10px; padding: 5px 9px; font-size: 11px; }
+</style>
+</head>
+<body>
+<div id="peta" role="region" aria-label="Peta satelit 16 kota dengan rata-rata ISPU"></div>
+<nav class="kaca menu" aria-label="Halaman dashboard"></nav>
+<div class="kaca ringkas" aria-live="polite"></div>
+<button type="button" class="kaca reset" title="Kembalikan peta ke seluruh Indonesia"><span class="ms" style="font-size:16px">open_in_full</span>Seluruh Indonesia</button>
+<div class="kaca layer" role="group" aria-label="Lapisan peta"></div>
+<div class="kaca legenda" aria-label="Legenda"></div>
+<script>
+(() => {
+  const D = __DATA__;
+  const INDONESIA = [[-10.5, 94.5], [6, 141.5]];
+  const ABU = "#9AA8BF";
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (v, d = 1) => (v == null ? "–" : v.toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d }));
+  const induk = (() => { try { return window.parent.document ? window.parent : null; } catch (e) { return null; } })();
+  const sempit = () => !!induk && induk.innerWidth < 768;
+  document.body.classList.toggle("sempit", sempit());
+
+  // ---- Peta & tile satelit (Esri World Imagery, tanpa API key) ----
+  const peta = L.map("peta", { zoomControl: false, zoomSnap: 0.25, minZoom: 3, maxZoom: 12 });
+  const tile = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 18, attribution: "Tiles © Esri — Esri, Maxar, Earthstar Geographics, GIS User Community",
+  }).addTo(peta);
+  // Koneksi ke server tile sesekali terputus (ERR_CONNECTION_RESET) → coba muat ulang tile itu maks. 2 kali
+  tile.on("tileerror", (e) => {
+    const t = e.tile, n = +(t.dataset.coba || 0), url = t.src;
+    if (n >= 2 || !url.startsWith("http")) return;
+    t.dataset.coba = n + 1;
+    // hanya bila tile masih dipakai (Leaflet mengganti src tile yang dibatalkan dengan gambar data: kosong)
+    setTimeout(() => { if (t.isConnected && t.src === url) t.src = url.split("?")[0] + "?coba=" + (n + 1); }, 700 * (n + 1));
+  });
+  L.control.zoom({ position: "bottomright" }).addTo(peta);
+  L.control.scale({ position: "bottomleft", imperial: false }).addTo(peta);
+
+  // ---- Lapisan: nilai, warna, teks label, legenda ----
+  const maks = (f) => Math.max(1e-9, ...D.kota.map(f).filter((v) => v != null));
+  const campur = (a, b, t) => {
+    const h = (x) => [1, 3, 5].map((i) => parseInt(x.slice(i, i + 2), 16));
+    const [p, q] = [h(a), h(b)];
+    return "#" + p.map((v, i) => Math.round(v + (q[i] - v) * Math.min(1, Math.max(0, t))).toString(16).padStart(2, "0")).join("");
+  };
+  const LAPIS = {
+    ispu: { judul: "ISPU", nilai: (k) => k.ispu, warna: (k) => (k.kat ? D.warna[k.kat] : ABU),
+            teks: (k) => k.kat || "tidak ada data", legenda: "kategori ISPU (rata-rata ispu_max)" },
+    pm25: { judul: "PM2.5", nilai: (k) => k.pm25, warna: (k) => (k.kat_pm25 ? D.warna[k.kat_pm25] : ABU),
+            teks: (k) => (k.pm25 == null ? "tidak ada data" : fmt(k.pm25) + " µg/m³"), legenda: "kategori sub-indeks PM2.5" },
+    ts: { judul: "% Hari Tidak Sehat", nilai: (k) => k.pct_ts,
+          warna: (k) => (k.pct_ts == null ? ABU : campur("#F4D6B0", "#B45309", k.pct_ts / maks((x) => x.pct_ts))),
+          teks: (k) => (k.pct_ts == null ? "tidak ada data" : fmt(k.pct_ts) + "% hari"), legenda: "gradasi" },
+  };
+  let lapis = "ispu";
+  let pilihan = null;   // kota yang diklik (popup); null = keadaan dasar
+
+  const aktif = (k) => {
+    if (pilihan) return k.kota === pilihan;
+    const f = D.fokus || {};
+    if (f.kota) return k.kota === f.kota;
+    if (f.pulau) return k.pulau === f.pulau;
+    return k.terpilih;
+  };
+
+  const popup = (k) => {
+    const w = k.kat ? D.warna[k.kat] : ABU, t = k.kat ? D.teks_warna[k.kat] : "#0B132B";
+    return `<div class="pop"><h4>${esc(k.kota)}</h4><div class="sub">${esc(k.provinsi)} · ${esc(k.pulau)}</div>
+      <div class="ispu">${fmt(k.ispu)} <small>rata-rata ISPU</small>
+        <span class="badge" style="background:${w};color:${t}">${esc(k.kat || "tidak ada data")}</span></div>
+      <dl><dt>Hari tidak sehat</dt><dd>${k.pct_ts == null ? "–" : fmt(k.pct_ts) + "%"}</dd>
+          <dt>Polutan kritis</dt><dd>${esc(k.polutan || "–")}</dd></dl>
+      <div class="sub" style="margin:6px 0 0">${esc(D.label_cams)}</div></div>`;
+  };
+
+  const penanda = D.kota.map((k) => {
+    const m = L.circleMarker([k.lat, k.lon], { radius: 8, weight: 1.2, color: "#FFFFFF", fillOpacity: .9 }).addTo(peta);
+    m.k = k;
+    m.bindTooltip("", { permanent: true, direction: "right", offset: [10, 0], interactive: false,
+                        className: "lbl" + (k.tercemar ? " tercemar" : "") });
+    m.bindPopup(popup(k), { className: "kaca-pop", maxWidth: 260, autoPanPaddingTopLeft: [80, 70], autoPanPaddingBottomRight: [170, 50] });
+    m.on("click", (e) => { L.DomEvent.stopPropagation(e); pilihan = k.kota; gambar(); });
+    return m;
+  });
+  // Popup berada di dalam lapisan peta (di bawah elemen kaca) → kartu ringkasan disembunyikan selama popup terbuka
+  peta.on("popupopen", () => document.body.classList.add("ada-popup"));
+  peta.on("popupclose", () => { document.body.classList.remove("ada-popup"); if (pilihan) { pilihan = null; gambar(); } });
+  peta.on("click", () => { pilihan = null; peta.closePopup(); gambar(); });
+  peta.on("zoomend moveend", () => labelTampil());
+
+  // Label: zoom jauh (< 6) → 5 kota teratas menurut lapisan aktif (+ kota yang dipilih); zoom dekat → semua.
+  // Penempatan berurutan menurut prioritas (kota dipilih, paling tercemar, nilai tertinggi): tiap label mencoba
+  // kanan → kiri → atas → bawah sampai tidak menimpa label lain atau elemen kaca (menu, ringkasan, layer, legenda).
+  const ARAH = [["right", [10, 0]], ["left", [-10, 0]], ["top", [0, -10]], ["bottom", [0, 10]]];
+  const tabrak = (a, b) => !(a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top);
+  let siap = false;   // label baru ditata setelah gambar() pertama (fitBounds awal memicu moveend lebih dulu)
+  function labelTampil() {
+    if (!siap) return;
+    const L_ = LAPIS[lapis], jauh = peta.getZoom() < 6;
+    const nilai = (m) => (L_.nilai(m.k) == null ? -1 : L_.nilai(m.k));
+    const lima = penanda.filter((m) => aktif(m.k) && L_.nilai(m.k) != null)
+      .sort((a, b) => nilai(b) - nilai(a)).slice(0, 5).map((m) => m.k.kota);
+    const urut = [...penanda].sort((a, b) => (b.k.kota === pilihan) - (a.k.kota === pilihan)
+      || aktif(b.k) - aktif(a.k) || b.k.tercemar - a.k.tercemar || nilai(b) - nilai(a));
+    const terpakai = [...document.querySelectorAll(".kaca")].map((e) => e.getBoundingClientRect());
+    const tepi = document.getElementById("peta").getBoundingClientRect();
+    urut.forEach((m) => {
+      const tampil = !jauh || lima.includes(m.k.kota) || m.k.kota === pilihan;
+      if (!tampil) { m.closeTooltip(); return; }
+      const tt = m.getTooltip();
+      let kotak = null;
+      for (const [arah, geser] of ARAH) {
+        tt.options.direction = arah; tt.options.offset = geser;
+        m.closeTooltip(); m.openTooltip();
+        if (!tt.getElement()) return;
+        kotak = tt.getElement().getBoundingClientRect();
+        const di_dalam = kotak.left >= tepi.left && kotak.right <= tepi.right && kotak.top >= tepi.top && kotak.bottom <= tepi.bottom;
+        if (di_dalam && !terpakai.some((t) => tabrak(kotak, t))) break;
+        if (arah === "bottom") { tt.options.direction = "right"; tt.options.offset = [10, 0]; m.closeTooltip(); m.openTooltip();
+                                 kotak = tt.getElement().getBoundingClientRect(); }
+      }
+      terpakai.push(kotak);
+      tt.getElement().classList.toggle("redup", !aktif(m.k));
+    });
+  }
+
+  function gambar() {
+    const L_ = LAPIS[lapis], mx = maks(L_.nilai);
+    penanda.forEach((m) => {
+      const k = m.k, v = L_.nilai(k), warna = L_.warna(k), nyala = aktif(k);
+      m.setRadius(v == null ? 5 : 6 + 12 * Math.sqrt(Math.max(v, 0) / mx));
+      m.setStyle({ fillColor: warna, fillOpacity: nyala ? .9 : .22, opacity: nyala ? 1 : .35, weight: k.tercemar ? 2.5 : 1.2,
+                   color: k.tercemar ? "#F4D6B0" : "#FFFFFF" });
+      if (nyala) m.bringToFront();
+      m.setTooltipContent(`<i style="background:${warna}"></i>${esc(k.kota)} · ${esc(L_.teks(k))}`);
+    });
+    document.querySelectorAll(".layer button").forEach((b) => {
+      b.classList.toggle("aktif", b.dataset.lapis === lapis); b.setAttribute("aria-pressed", b.dataset.lapis === lapis);
+    });
+    const lg = document.querySelector(".legenda");
+    lg.innerHTML = L_.legenda === "gradasi"
+      ? `<span>0%</span><span class="gradasi" aria-hidden="true"></span><span>${fmt(mx)}% hari tidak sehat</span>`
+      : D.urutan_kategori.map((c) => `<span><i style="background:${D.warna[c]}"></i>${esc(c)}</span>`).join("");
+    lg.setAttribute("aria-label", "Legenda " + L_.legenda);
+    labelTampil();
+  }
+
+  // ---- Kartu ringkasan ----
+  const R = D.ringkasan;
+  document.querySelector(".ringkas").innerHTML =
+    `<div class="alis">Lokasi terpilih</div><div class="nama">${esc(R.nama)}</div>
+     <div class="angka">${esc(R.ispu)}<small>rata-rata ISPU · ${esc(R.kat)}</small></div>
+     <div class="baris">${R.n_kota} dari ${R.n_total} kota · paling tercemar <b>${esc(R.tercemar)}</b></div>`;
+
+  // ---- Pil layer ----
+  document.querySelector(".layer").innerHTML = Object.entries(LAPIS)
+    .map(([id, l]) => `<button type="button" data-lapis="${id}" aria-pressed="false">${esc(l.judul)}</button>`).join("");
+  document.querySelectorAll(".layer button").forEach((b) => b.addEventListener("click", () => { lapis = b.dataset.lapis; gambar(); }));
+
+  // ---- Menu ikon: klik tautan halaman yang sama di sidebar dokumen induk (navigasi di dalam app) ----
+  function buka(item) {
+    try {
+      const doc = induk.document;
+      const segmen = (href) => new URL(href, doc.baseURI).pathname.replace(/\/+$/, "").split("/").pop();
+      const lain = D.menu.map((x) => x.path).filter(Boolean);
+      const a = [...doc.querySelectorAll('[data-testid="stSidebarNav"] a')]
+        .find((l) => (item.path ? segmen(l.href) === item.path : !lain.includes(segmen(l.href))));
+      if (a) { a.click(); return; }
+    } catch (e) { /* jatuh ke cadangan di bawah */ }
+    window.open(new URL(item.path, (induk || window).location.origin + "/").href, "_blank", "noopener");
+  }
+  const menu = document.querySelector(".menu");
+  menu.innerHTML = D.menu.map((x, i) => `<button type="button" data-i="${i}" data-judul="${esc(x.judul)}"
+      aria-label="${esc(x.judul)}"${x.aktif ? ' class="aktif" aria-current="page"' : ""}><span class="ms">${esc(x.ikon)}</span></button>`).join("");
+  menu.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => buka(D.menu[+b.dataset.i])));
+
+  // ---- Tampilan awal: Indonesia, atau wilayah filter sidebar ----
+  const lihat = (batas) => {
+    const s = sempit();
+    // kiri: ruang menu ikon; kanan cukup kecil (pil layer hanya di pojok kanan atas, kota paling timur lebih ke bawah)
+    peta.fitBounds(batas, { paddingTopLeft: s ? [12, 70] : [66, 20], paddingBottomRight: s ? [12, 36] : [20, 44], maxZoom: 8 });
+  };
+  document.querySelector(".reset").addEventListener("click", () => { pilihan = null; peta.closePopup(); gambar(); lihat(INDONESIA); });
+  lihat(D.batas || INDONESIA);
+  siap = true;
+  gambar();
+
+  // Lebar halaman induk berubah (mis. < 768 px) → tata letak & ukuran peta menyesuaikan
+  const saatResize = () => {
+    try {
+      const s = sempit();
+      if (s !== document.body.classList.contains("sempit")) {
+        document.body.classList.toggle("sempit", s); peta.invalidateSize(); lihat(D.batas || INDONESIA);
+      }
+    } catch (e) { /* iframe sudah dilepas */ }
+  };
+  if (induk) {
+    induk.addEventListener("resize", saatResize);
+    window.addEventListener("pagehide", () => induk.removeEventListener("resize", saatResize));
+  }
+})();
+</script>
+</body>
+</html>

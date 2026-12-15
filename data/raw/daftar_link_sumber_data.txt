@@ -1,0 +1,108 @@
+DAFTAR LINK SUMBER DATA – Dataset ISPU Lomba AI & Coding Dashboard Challenge 2026
+
+A. Satu Data Jakarta (DLH DKI Jakarta) -> ispu_jakarta_stasiun_DLH_2022-2025.csv
+1. https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=data-indeks-standar-pencemar-udara-ispu-di-provinsi-dki-jakarta-2023&data_no=1
+2. https://satudata.jakarta.go.id/open-data/detail?kategori=dataset&page_url=data-indeks-standar-pencemar-udara-ispu-di-provinsi-dki-jakarta&data_no=1
+
+B. Copernicus CAMS via Open-Meteo Air Quality API -> ispu_16kota_6pulau_2023-2026.csv
+Dokumentasi: https://open-meteo.com/en/docs/air-quality-api
+Pemilik data: https://atmosphere.copernicus.eu/
+
+[Sumatera] Sumatera Selatan - Palembang (-2.976, 104.775)
+1. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.976&longitude=104.775&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+2. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.976&longitude=104.775&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+3. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.976&longitude=104.775&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+4. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.976&longitude=104.775&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Sumatera] Riau - Pekanbaru (0.507, 101.448)
+5. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=0.507&longitude=101.448&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+6. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=0.507&longitude=101.448&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+7. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=0.507&longitude=101.448&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+8. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=0.507&longitude=101.448&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Sumatera] Jambi - Jambi (-1.61, 103.613)
+9. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-1.61&longitude=103.613&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+10. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-1.61&longitude=103.613&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+11. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-1.61&longitude=103.613&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+12. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-1.61&longitude=103.613&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Jawa] DKI Jakarta - Jakarta (-6.2, 106.817)
+13. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.2&longitude=106.817&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+14. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.2&longitude=106.817&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+15. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.2&longitude=106.817&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+16. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.2&longitude=106.817&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Jawa] Jawa Timur - Surabaya (-7.257, 112.752)
+17. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-7.257&longitude=112.752&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+18. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-7.257&longitude=112.752&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+19. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-7.257&longitude=112.752&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+20. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-7.257&longitude=112.752&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Jawa] Jawa Barat - Bandung (-6.917, 107.619)
+21. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.917&longitude=107.619&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+22. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.917&longitude=107.619&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+23. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.917&longitude=107.619&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+24. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-6.917&longitude=107.619&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Kalimantan] Kalimantan Tengah - Palangka Raya (-2.21, 113.92)
+25. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.21&longitude=113.92&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+26. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.21&longitude=113.92&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+27. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.21&longitude=113.92&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+28. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.21&longitude=113.92&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Kalimantan] Kalimantan Barat - Pontianak (-0.027, 109.333)
+29. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.027&longitude=109.333&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+30. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.027&longitude=109.333&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+31. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.027&longitude=109.333&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+32. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.027&longitude=109.333&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Kalimantan] Kalimantan Selatan - Banjarmasin (-3.317, 114.59)
+33. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-3.317&longitude=114.59&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+34. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-3.317&longitude=114.59&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+35. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-3.317&longitude=114.59&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+36. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-3.317&longitude=114.59&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Sulawesi] Sulawesi Selatan - Makassar (-5.148, 119.432)
+37. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-5.148&longitude=119.432&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+38. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-5.148&longitude=119.432&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+39. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-5.148&longitude=119.432&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+40. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-5.148&longitude=119.432&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Sulawesi] Sulawesi Tengah - Palu (-0.899, 119.87)
+41. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.899&longitude=119.87&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+42. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.899&longitude=119.87&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+43. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.899&longitude=119.87&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+44. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.899&longitude=119.87&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Sulawesi] Sulawesi Utara - Manado (1.474, 124.842)
+45. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=1.474&longitude=124.842&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+46. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=1.474&longitude=124.842&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+47. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=1.474&longitude=124.842&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+48. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=1.474&longitude=124.842&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Bali & Nusa Tenggara] Bali - Denpasar (-8.65, 115.216)
+49. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-8.65&longitude=115.216&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+50. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-8.65&longitude=115.216&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+51. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-8.65&longitude=115.216&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+52. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-8.65&longitude=115.216&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Papua] Papua - Jayapura (-2.533, 140.717)
+53. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.533&longitude=140.717&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+54. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.533&longitude=140.717&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+55. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.533&longitude=140.717&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+56. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-2.533&longitude=140.717&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Papua] Papua Tengah - Timika (-4.547, 136.888)
+57. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-4.547&longitude=136.888&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+58. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-4.547&longitude=136.888&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+59. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-4.547&longitude=136.888&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+60. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-4.547&longitude=136.888&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+[Papua] Papua Barat Daya - Sorong (-0.876, 131.255)
+61. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.876&longitude=131.255&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2023-01-01&end_date=2023-12-31&timezone=Asia%2FJakarta
+62. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.876&longitude=131.255&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2024-01-01&end_date=2024-12-31&timezone=Asia%2FJakarta
+63. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.876&longitude=131.255&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2025-01-01&end_date=2025-12-31&timezone=Asia%2FJakarta
+64. https://air-quality-api.open-meteo.com/v1/air-quality?latitude=-0.876&longitude=131.255&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&start_date=2026-01-01&end_date=2026-10-31&timezone=Asia%2FJakarta
+
+C. Dasar perhitungan ISPU
+Permen LHK No. P.14/MENLHK/SETJEN/KUM.1/7/2020 tentang Indeks Standar Pencemar Udara (cari salinan resminya di jdih.menlhk.go.id / peraturan.bpk.go.id)

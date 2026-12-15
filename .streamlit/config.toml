@@ -1,0 +1,27 @@
+[theme]
+base = "light"
+primaryColor = "#B45309"
+backgroundColor = "#F7F4EF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0B132B"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap, sans-serif"
+baseRadius = "large"
+borderColor = "#E5E0D8"
+linkColor = "#1F6F8B"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0B132B"
+secondaryBackgroundColor = "#1C2541"
+textColor = "#E6EAF2"
+borderColor = "#3A506B"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true

@@ -1,0 +1,31 @@
+﻿no,dataset,langkah,alasan,keputusan,baris_terdampak,baris_sebelum,baris_sesudah
+1,utama_cams,ubah tanggal ke datetime,dibutuhkan untuk fitur waktu dan agregasi,,0,22400,22400
+2,utama_cams,rapikan teks kolom 'pulau',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,22400,22400
+3,utama_cams,rapikan teks kolom 'provinsi',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,22400,22400
+4,utama_cams,rapikan teks kolom 'kota',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,22400,22400
+5,utama_cams,rapikan teks kolom 'parameter_kritis',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,22400,22400
+6,utama_cams,rapikan teks kolom 'kategori',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,22400,22400
+7,utama_cams,hapus duplikat kota+tanggal,satu entitas hanya boleh punya satu nilai per hari,simpan kemunculan pertama,0,22400,22400
+8,utama_cams,hitung ulang kategori dari ispu_max,memastikan kategori sesuai batas Permen LHK P.14/2020,kolom `kategori` = hasil hitung Permen; nilai asli disimpan di `kategori_sumber`; baris yang berbeda ditandai `kategori_dikoreksi`,0,22400,22400
+9,utama_cams,verifikasi parameter_kritis = sub-indeks tertinggi,konsistensi internal dataset,tidak ada perubahan (hanya verifikasi),0,22400,22400
+10,utama_cams,tandai ispu_max > 500,tabel Permen hanya sampai 500; nilai di atasnya hasil ekstrapolasi linear,"nilai dipertahankan (bukan error), diberi flag `ispu_ekstrapolasi`",33,22400,22400
+11,utama_cams,tambah fitur waktu & flag,"kolom tahun, bulan, nama_bulan, musim, tidak_sehat, berbahaya","Kemarau = Mei–Okt, Hujan = Nov–Apr",0,22400,22400
+12,jakarta_dlh,ubah tanggal ke datetime,dibutuhkan untuk fitur waktu dan agregasi,,0,5218,5218
+13,jakarta_dlh,rapikan teks kolom 'provinsi',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,5218,5218
+14,jakarta_dlh,rapikan teks kolom 'stasiun',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,5218,5218
+15,jakarta_dlh,rapikan teks kolom 'parameter_pencemar_kritis',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,5,5218,5218
+16,jakarta_dlh,rapikan teks kolom 'kategori',"standarisasi nama (spasi berlebih, string kosong)",strip + hapus spasi ganda; string kosong → NaN,0,5218,5218
+17,jakarta_dlh,hapus duplikat stasiun+tanggal,satu entitas hanya boleh punya satu nilai per hari,simpan kemunculan pertama,0,5218,5218
+18,jakarta_dlh,ispu_max = 0 tanpa sub-indeks → NaN,Tahap 2: semua baris ini tidak punya sub-indeks dan kategori; angka 0 bukan hasil ukur,ubah ke NaN agar rata-rata tidak bias ke bawah,31,5218,5218
+19,jakarta_dlh,buang baris tanpa ispu_max,baris tidak memuat satu pun nilai ISPU,dibuang; tidak diimputasi,31,5218,5187
+20,jakarta_dlh,sub-indeks kosong dibiarkan NaN,imputasi akan mengarang nilai pengukuran,tidak diimputasi,835,5187,5187
+21,jakarta_dlh,tandai ispu_max ≠ sub-indeks tertinggi,"Tahap 2: DKI5 Jan 2023, sub-indeks PM2.5 kosong; ispu_max resmi tidak bisa diverifikasi","ispu_max resmi dipertahankan, diberi flag `ispu_max_konsisten` = False",31,5187,5187
+22,jakarta_dlh,hitung ulang kategori dari ispu_max,memastikan kategori sesuai batas Permen LHK P.14/2020,kolom `kategori` = hasil hitung Permen; nilai asli disimpan di `kategori_sumber`; baris yang berbeda ditandai `kategori_dikoreksi`,21,5187,5187
+23,jakarta_dlh,parameter kritis: pertahankan nilai DLH yang valid,nama polutan valid dan cocok dengan sub-indeks tertinggi,PM25 diseragamkan menjadi PM2.5,4933,5187,5187
+24,jakarta_dlh,parameter kritis: turunkan dari sub-indeks tertinggi,"nilai sumber kosong, berupa kode angka tanpa dokumentasi, atau tidak cocok dengan sub-indeks",rincian: kosong di sumber = 44; kode angka/tidak valid = 152; nama valid tapi bukan sub-indeks tertinggi = 27,223,5187,5187
+25,jakarta_dlh,parameter kritis: tidak dapat ditentukan,ispu_max tidak konsisten dengan sub-indeks yang tersedia,dibiarkan NaN,31,5187,5187
+26,jakarta_dlh,tambah fitur waktu & flag,"kolom tahun, bulan, nama_bulan, musim, tidak_sehat, berbahaya","Kemarau = Mei–Okt, Hujan = Nov–Apr",0,5187,5187
+27,utama_cams,buat agregat_bulanan_kota.csv,tabel siap pakai untuk EDA & dashboard,dihitung dari ispu_harian_clean,0,22400,736
+28,utama_cams,buat agregat_bulanan_pulau.csv,tabel siap pakai untuk EDA & dashboard,dihitung dari ispu_harian_clean,0,22400,276
+29,utama_cams,buat agregat_tahunan_kota.csv,tabel siap pakai untuk EDA & dashboard,dihitung dari ispu_harian_clean,0,22400,64
+30,utama_cams,buat ringkasan_kota.csv,tabel siap pakai untuk EDA & dashboard,dihitung dari ispu_harian_clean,0,22400,16
